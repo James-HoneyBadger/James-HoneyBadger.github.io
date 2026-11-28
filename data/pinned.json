@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-11-28T00:41:49.237Z",
+  "generatedAt": "2026-11-28T18:26:32.688Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
@@ -37,13 +37,13 @@
     },
     {
       "owner": "James-HoneyBadger",
-      "name": "honey-ledger",
-      "url": "https://github.com/James-HoneyBadger/honey-ledger",
-      "description": "Honey Ledger is a self-contained Electron desktop application for individuals who want full control over their financial data. And loads MicroSoft Money files!",
-      "language": "Go",
+      "name": "HB_Continuum",
+      "url": "https://github.com/James-HoneyBadger/HB_Continuum",
+      "description": "Local-first personal archive and historical research workstation: email, documents and social exports; SQLCipher encryption; optional local AI",
+      "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-26T20:03:00Z",
+      "pushedAt": "2026-11-28T18:24:46Z",
       "archived": false
     },
     {
@@ -59,13 +59,13 @@
     },
     {
       "owner": "James-HoneyBadger",
-      "name": "HB_SunRise",
-      "url": "https://github.com/James-HoneyBadger/HB_SunRise",
-      "description": "Resurrect decades-old Microsoft Money (.mny / .mbf) files natively on Windows, macOS, and Linux — zero dependencies, 100% offline.",
+      "name": "honey-ledger",
+      "url": "https://github.com/James-HoneyBadger/honey-ledger",
+      "description": "Honey Ledger is a self-contained Electron desktop application for individuals who want full control over their financial data. And loads MicroSoft Money files!",
       "language": "Go",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-26T20:28:16Z",
+      "pushedAt": "2026-11-28T13:03:15Z",
       "archived": false
     }
   ]
