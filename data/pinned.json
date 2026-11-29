@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-11-29T06:33:21.526Z",
+  "generatedAt": "2026-11-29T18:27:39.818Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
@@ -10,18 +10,18 @@
       "language": "C++",
       "stars": 25,
       "forks": 1,
-      "pushedAt": "2026-11-29T04:57:58Z",
+      "pushedAt": "2026-11-29T14:19:34Z",
       "archived": false
     },
     {
       "owner": "James-HoneyBadger",
       "name": "Mellivora_OS_PicoCalc",
       "url": "https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc",
-      "description": "Mellivora OS port for the Clockwork PicoCalc handheld device, featuring a full shell, productivity applications, BASIC and Tiny C interpreters, scripting support, and extensive documentation.",
+      "description": "Keyboard-driven firmware for Clockwork PicoCalc: shell, microSD, productivity tools, BASIC, Tiny C and Forth; Pico, Pico 2 and Pico 2 W.",
       "language": "C",
       "stars": 7,
       "forks": 1,
-      "pushedAt": "2026-11-28T21:28:54Z",
+      "pushedAt": "2026-11-29T17:32:03Z",
       "archived": false
     },
     {
@@ -43,7 +43,18 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-29T06:10:23Z",
+      "pushedAt": "2026-11-29T17:37:20Z",
+      "archived": false
+    },
+    {
+      "owner": "James-HoneyBadger",
+      "name": "TesseraGrid",
+      "url": "https://github.com/James-HoneyBadger/TesseraGrid",
+      "description": "A fast, native cellular automata laboratory built with Rust and egui. Explore 11 automaton modes, interactive visualization, scientific analysis, and reproducible experiments through a unified GUI and headless CLI. MIT licensed.",
+      "language": "Rust",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-29T18:14:33Z",
       "archived": false
     },
     {
@@ -54,18 +65,7 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-28T22:43:16Z",
-      "archived": false
-    },
-    {
-      "owner": "James-HoneyBadger",
-      "name": "honey-ledger",
-      "url": "https://github.com/James-HoneyBadger/honey-ledger",
-      "description": "Honey Ledger is a self-contained Electron desktop application for individuals who want full control over their financial data. And loads MicroSoft Money files!",
-      "language": "Go",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-28T21:28:49Z",
+      "pushedAt": "2026-11-29T12:59:20Z",
       "archived": false
     }
   ]

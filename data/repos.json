@@ -1,19 +1,40 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-11-29T12:29:01.134Z",
+  "generatedAt": "2026-11-29T18:27:40.361Z",
   "repos": [
     {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "",
-      "language": "JavaScript",
+      "name": "TesseraGrid",
+      "url": "https://github.com/James-HoneyBadger/TesseraGrid",
+      "description": "A fast, native cellular automata laboratory built with Rust and egui. Explore 11 automaton modes, interactive visualization, scientific analysis, and reproducible experiments through a unified GUI and headless CLI. MIT licensed.",
+      "language": "Rust",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-29T06:33:23Z",
-      "createdAt": "2025-12-12T14:54:30Z",
+      "pushedAt": "2026-11-29T18:14:33Z",
+      "createdAt": "2025-11-19T16:28:55Z",
       "archived": false,
-      "topics": [],
-      "license": "",
+      "topics": [
+        "artificial-l",
+        "cellular-automaton",
+        "complex-",
+        "computional-science",
+        "conways-game-of-life",
+        "cross-plat",
+        "educational-so",
+        "egui",
+        "emergent",
+        "game-of-life",
+        "honey-badger-universe",
+        "langto",
+        "open-source",
+        "reporod",
+        "rust",
+        "scien",
+        "simuation",
+        "visualization",
+        "wireword",
+        "wolfram"
+      ],
+      "license": "MIT",
       "homepage": ""
     },
     {
@@ -23,7 +44,7 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-29T06:10:23Z",
+      "pushedAt": "2026-11-29T17:37:20Z",
       "createdAt": "2026-11-25T20:46:02Z",
       "archived": false,
       "topics": [
@@ -46,13 +67,32 @@
       "homepage": ""
     },
     {
+      "name": "Mellivora_OS_PicoCalc",
+      "url": "https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc",
+      "description": "Keyboard-driven firmware for Clockwork PicoCalc: shell, microSD, productivity tools, BASIC, Tiny C and Forth; Pico, Pico 2 and Pico 2 W.",
+      "language": "C",
+      "stars": 7,
+      "forks": 1,
+      "pushedAt": "2026-11-29T17:32:03Z",
+      "createdAt": "2026-04-16T15:48:44Z",
+      "archived": false,
+      "topics": [
+        "hobby-kernel",
+        "hobby-os",
+        "os-development",
+        "pico-calc"
+      ],
+      "license": "GPL-3.0",
+      "homepage": ""
+    },
+    {
       "name": "Time_Warp_Universe",
       "url": "https://github.com/James-HoneyBadger/Time_Warp_Universe",
       "description": "A retro-computing universe: original HB-1 and HB-2 computer systems, CHIP-8, ten classic language engines, a unified debugger and hands-on computing education.",
       "language": "C++",
       "stars": 25,
       "forks": 1,
-      "pushedAt": "2026-11-29T04:57:58Z",
+      "pushedAt": "2026-11-29T14:19:34Z",
       "createdAt": "2025-10-09T01:06:28Z",
       "archived": false,
       "topics": [
@@ -81,27 +121,13 @@
       "homepage": ""
     },
     {
-      "name": "CHIP-8",
-      "url": "https://github.com/James-HoneyBadger/CHIP-8",
-      "description": "A COSMAC VIP emulator with a complete CHIP-8 system: the CDP1802 and the 1977 interpreter as firmware, a linker, a standard library, twenty-three programs, and a desktop application — all in Python.",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-29T04:57:48Z",
-      "createdAt": "2026-11-01T13:02:10Z",
-      "archived": false,
-      "topics": [],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
       "name": "HB_Computers",
       "url": "https://github.com/James-HoneyBadger/HB_Computers",
       "description": "Two fictional retro computers: Kestrel (1982, 6502) and Kestrel 16 (1992, 65816). Rust emulator, machine-code ROMs, BASIC, assemblers, cartridges and manuals.",
       "language": "Rust",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-29T04:57:36Z",
+      "pushedAt": "2026-11-29T14:17:06Z",
       "createdAt": "2026-11-01T12:49:32Z",
       "archived": false,
       "topics": [
@@ -113,6 +139,61 @@
         "rust"
       ],
       "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "CHIP-8",
+      "url": "https://github.com/James-HoneyBadger/CHIP-8",
+      "description": "A COSMAC VIP emulator with a complete CHIP-8 system: the CDP1802 and the 1977 interpreter as firmware, a linker, a standard library, twenty-three programs, and a desktop application — all in Python.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-29T14:14:55Z",
+      "createdAt": "2026-11-01T13:02:10Z",
+      "archived": false,
+      "topics": [],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "HB_Briefing",
+      "url": "https://github.com/James-HoneyBadger/HB_Briefing",
+      "description": "Local-first RSS/Atom signal monitor: grades what matters, verifies flagged items, keeps dossiers and cited reports. GUI, TUI, web, CLI, WASM.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-29T12:59:20Z",
+      "createdAt": "2026-11-13T14:37:32Z",
+      "archived": false,
+      "topics": [
+        "atom",
+        "cli",
+        "compliance",
+        "litigation",
+        "local-first",
+        "news-monitor",
+        "osint",
+        "python",
+        "regulatory",
+        "rss",
+        "sqlite",
+        "tkinter"
+      ],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-29T12:29:02Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [],
+      "license": "",
       "homepage": ""
     },
     {
@@ -138,33 +219,6 @@
         "qif"
       ],
       "license": "GPL-3.0",
-      "homepage": ""
-    },
-    {
-      "name": "HB_Briefing",
-      "url": "https://github.com/James-HoneyBadger/HB_Briefing",
-      "description": "Local-first RSS/Atom signal monitor: grades what matters, verifies flagged items, keeps dossiers and cited reports. GUI, TUI, web, CLI, WASM.",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-28T22:43:16Z",
-      "createdAt": "2026-11-13T14:37:32Z",
-      "archived": false,
-      "topics": [
-        "atom",
-        "cli",
-        "compliance",
-        "litigation",
-        "local-first",
-        "news-monitor",
-        "osint",
-        "python",
-        "regulatory",
-        "rss",
-        "sqlite",
-        "tkinter"
-      ],
-      "license": "MIT",
       "homepage": ""
     },
     {
@@ -216,25 +270,6 @@
       "archived": false,
       "topics": [],
       "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "Mellivora_OS_PicoCalc",
-      "url": "https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc",
-      "description": "Mellivora OS port for the Clockwork PicoCalc handheld device, featuring a full shell, productivity applications, BASIC and Tiny C interpreters, scripting support, and extensive documentation.",
-      "language": "C",
-      "stars": 7,
-      "forks": 1,
-      "pushedAt": "2026-11-28T21:28:54Z",
-      "createdAt": "2026-04-16T15:48:44Z",
-      "archived": false,
-      "topics": [
-        "hobby-kernel",
-        "hobby-os",
-        "os-development",
-        "pico-calc"
-      ],
-      "license": "GPL-3.0",
       "homepage": ""
     },
     {
@@ -405,32 +440,6 @@
       ],
       "license": "MIT",
       "homepage": "https://github.com/James-HoneyBadger/SagaCraft/releases/latest"
-    },
-    {
-      "name": "TesseraGrid",
-      "url": "https://github.com/James-HoneyBadger/TesseraGrid",
-      "description": "Tessera Grid — a fast Rust/egui cellular-automata simulator with 10 rule sets, 8 themes, headless CLI and PNG/GIF/RLE export",
-      "language": "Rust",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-28T21:28:51Z",
-      "createdAt": "2025-11-19T16:28:55Z",
-      "archived": false,
-      "topics": [
-        "automata",
-        "cellular-automata",
-        "conway-game-of-life",
-        "desktop-app",
-        "eframe",
-        "egui",
-        "gif-export",
-        "langtons-ant",
-        "rust",
-        "simulation",
-        "wireworld"
-      ],
-      "license": "MIT",
-      "homepage": ""
     },
     {
       "name": "HB_Iowa_Small_Claims_Guide",
