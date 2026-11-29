@@ -1,32 +1,7 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-11-29T00:46:46.300Z",
+  "generatedAt": "2026-11-29T06:33:21.909Z",
   "repos": [
-    {
-      "name": "HB_SunRise",
-      "url": "https://github.com/James-HoneyBadger/HB_SunRise",
-      "description": "Resurrect decades-old Microsoft Money (.mny / .mbf) files natively on Windows, macOS, and Linux — zero dependencies, 100% offline.",
-      "language": "Go",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-28T23:11:38Z",
-      "createdAt": "2026-11-23T14:17:08Z",
-      "archived": false,
-      "topics": [
-        "cli",
-        "data-rec",
-        "golang",
-        "jet4",
-        "mbf",
-        "microsof-money",
-        "mny",
-        "msisam",
-        "personal-finance",
-        "qif"
-      ],
-      "license": "GPL-3.0",
-      "homepage": ""
-    },
     {
       "name": "HB_Continuum",
       "url": "https://github.com/James-HoneyBadger/HB_Continuum",
@@ -34,7 +9,7 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-28T23:11:09Z",
+      "pushedAt": "2026-11-29T06:10:23Z",
       "createdAt": "2026-11-25T20:46:02Z",
       "archived": false,
       "topics": [
@@ -63,7 +38,7 @@
       "language": "C++",
       "stars": 25,
       "forks": 1,
-      "pushedAt": "2026-11-28T23:09:45Z",
+      "pushedAt": "2026-11-29T04:57:58Z",
       "createdAt": "2025-10-09T01:06:28Z",
       "archived": false,
       "topics": [
@@ -89,6 +64,80 @@
         "virtual-machine"
       ],
       "license": "AGPL-3.0",
+      "homepage": ""
+    },
+    {
+      "name": "CHIP-8",
+      "url": "https://github.com/James-HoneyBadger/CHIP-8",
+      "description": "A COSMAC VIP emulator with a complete CHIP-8 system: the CDP1802 and the 1977 interpreter as firmware, a linker, a standard library, twenty-three programs, and a desktop application — all in Python.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-29T04:57:48Z",
+      "createdAt": "2026-11-01T13:02:10Z",
+      "archived": false,
+      "topics": [],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "HB_Computers",
+      "url": "https://github.com/James-HoneyBadger/HB_Computers",
+      "description": "Two fictional retro computers: Kestrel (1982, 6502) and Kestrel 16 (1992, 65816). Rust emulator, machine-code ROMs, BASIC, assemblers, cartridges and manuals.",
+      "language": "Rust",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-29T04:57:36Z",
+      "createdAt": "2026-11-01T12:49:32Z",
+      "archived": false,
+      "topics": [
+        "6502",
+        "65816",
+        "basic",
+        "emulator",
+        "retrocomputing",
+        "rust"
+      ],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-29T00:46:47Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [],
+      "license": "",
+      "homepage": ""
+    },
+    {
+      "name": "HB_SunRise",
+      "url": "https://github.com/James-HoneyBadger/HB_SunRise",
+      "description": "Resurrect decades-old Microsoft Money (.mny / .mbf) files natively on Windows, macOS, and Linux — zero dependencies, 100% offline.",
+      "language": "Go",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-28T23:11:38Z",
+      "createdAt": "2026-11-23T14:17:08Z",
+      "archived": false,
+      "topics": [
+        "cli",
+        "data-rec",
+        "golang",
+        "jet4",
+        "mbf",
+        "microsof-money",
+        "mny",
+        "msisam",
+        "personal-finance",
+        "qif"
+      ],
+      "license": "GPL-3.0",
       "homepage": ""
     },
     {
@@ -119,20 +168,6 @@
       "homepage": ""
     },
     {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-28T21:31:09Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [],
-      "license": "",
-      "homepage": ""
-    },
-    {
       "name": "HB_PDF_Studio",
       "url": "https://github.com/James-HoneyBadger/HB_PDF_Studio",
       "description": "HB PDF Studio — a free, open-source PDF editor for drawings, built for Linux on ARM64 (AArch64). AArch64-focused build of Open PDF Studio: markup, measuring to scale, revision compare, CAD import and MCP.",
@@ -156,27 +191,6 @@
       "homepage": ""
     },
     {
-      "name": "HB_Computers",
-      "url": "https://github.com/James-HoneyBadger/HB_Computers",
-      "description": "Two fictional retro computers: Kestrel (1982, 6502) and Kestrel 16 (1992, 65816). Rust emulator, machine-code ROMs, BASIC, assemblers, cartridges and manuals.",
-      "language": "Rust",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-28T21:28:57Z",
-      "createdAt": "2026-11-01T12:49:32Z",
-      "archived": false,
-      "topics": [
-        "6502",
-        "65816",
-        "basic",
-        "emulator",
-        "retrocomputing",
-        "rust"
-      ],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
       "name": "GimletWorks",
       "url": "https://github.com/James-HoneyBadger/GimletWorks",
       "description": "One workbench for system administration, cryptography, and metadata privacy.",
@@ -185,20 +199,6 @@
       "forks": 0,
       "pushedAt": "2026-11-28T21:28:57Z",
       "createdAt": "2026-10-23T16:20:09Z",
-      "archived": false,
-      "topics": [],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "CHIP-8",
-      "url": "https://github.com/James-HoneyBadger/CHIP-8",
-      "description": "A COSMAC VIP emulator with a complete CHIP-8 system: the CDP1802 and the 1977 interpreter as firmware, a linker, a standard library, twenty-three programs, and a desktop application — all in Python.",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-28T21:28:57Z",
-      "createdAt": "2026-11-01T13:02:10Z",
       "archived": false,
       "topics": [],
       "license": "MIT",
