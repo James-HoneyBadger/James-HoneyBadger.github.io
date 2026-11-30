@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-11-30T06:46:58.151Z",
+  "generatedAt": "2026-11-30T18:30:16.831Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
@@ -21,7 +21,7 @@
       "language": "C",
       "stars": 7,
       "forks": 1,
-      "pushedAt": "2026-11-30T03:44:58Z",
+      "pushedAt": "2026-11-30T17:50:27Z",
       "archived": false
     },
     {
@@ -51,10 +51,10 @@
       "name": "Gizmo_OS",
       "url": "https://github.com/James-HoneyBadger/Gizmo_OS",
       "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first Honey Badger Universe project.",
-      "language": "",
+      "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-30T03:44:28Z",
+      "pushedAt": "2026-11-30T14:23:42Z",
       "archived": false
     },
     {
@@ -65,7 +65,7 @@
       "language": "Rust",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-30T03:45:05Z",
+      "pushedAt": "2026-11-30T18:03:12Z",
       "archived": false
     }
   ]
