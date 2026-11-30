@@ -1,7 +1,83 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-11-29T18:27:40.361Z",
+  "generatedAt": "2026-11-30T00:47:27.293Z",
   "repos": [
+    {
+      "name": "Gizmo_OS",
+      "url": "https://github.com/James-HoneyBadger/Gizmo_OS",
+      "description": "",
+      "language": "",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-30T00:45:34Z",
+      "createdAt": "2026-11-30T00:45:32Z",
+      "archived": false,
+      "topics": [],
+      "license": "",
+      "homepage": ""
+    },
+    {
+      "name": "Mellivora_OS_PicoCalc",
+      "url": "https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc",
+      "description": "Keyboard-driven firmware for Clockwork PicoCalc: shell, microSD, productivity tools, BASIC, Tiny C and Forth; Pico, Pico 2 and Pico 2 W.",
+      "language": "C",
+      "stars": 7,
+      "forks": 1,
+      "pushedAt": "2026-11-29T21:33:40Z",
+      "createdAt": "2026-04-16T15:48:44Z",
+      "archived": false,
+      "topics": [
+        "hobby-kernel",
+        "hobby-os",
+        "os-development",
+        "pico-calc"
+      ],
+      "license": "GPL-3.0",
+      "homepage": ""
+    },
+    {
+      "name": "HB_Continuum",
+      "url": "https://github.com/James-HoneyBadger/HB_Continuum",
+      "description": "Local-first personal archive and historical research workstation: email, documents and social exports; SQLCipher encryption; optional local AI",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-29T19:11:54Z",
+      "createdAt": "2026-11-25T20:46:02Z",
+      "archived": false,
+      "topics": [
+        "archive",
+        "cryptography",
+        "email",
+        "evidence",
+        "fts5",
+        "imap",
+        "local-first",
+        "mcp",
+        "ollama",
+        "python",
+        "sqlcipher",
+        "sqlite",
+        "tauri",
+        "vue"
+      ],
+      "license": "GPL-3.0",
+      "homepage": ""
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-29T18:27:42Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [],
+      "license": "",
+      "homepage": ""
+    },
     {
       "name": "TesseraGrid",
       "url": "https://github.com/James-HoneyBadger/TesseraGrid",
@@ -35,54 +111,6 @@
         "wolfram"
       ],
       "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "HB_Continuum",
-      "url": "https://github.com/James-HoneyBadger/HB_Continuum",
-      "description": "Local-first personal archive and historical research workstation: email, documents and social exports; SQLCipher encryption; optional local AI",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-29T17:37:20Z",
-      "createdAt": "2026-11-25T20:46:02Z",
-      "archived": false,
-      "topics": [
-        "archive",
-        "cryptography",
-        "email",
-        "evidence",
-        "fts5",
-        "imap",
-        "local-first",
-        "mcp",
-        "ollama",
-        "python",
-        "sqlcipher",
-        "sqlite",
-        "tauri",
-        "vue"
-      ],
-      "license": "GPL-3.0",
-      "homepage": ""
-    },
-    {
-      "name": "Mellivora_OS_PicoCalc",
-      "url": "https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc",
-      "description": "Keyboard-driven firmware for Clockwork PicoCalc: shell, microSD, productivity tools, BASIC, Tiny C and Forth; Pico, Pico 2 and Pico 2 W.",
-      "language": "C",
-      "stars": 7,
-      "forks": 1,
-      "pushedAt": "2026-11-29T17:32:03Z",
-      "createdAt": "2026-04-16T15:48:44Z",
-      "archived": false,
-      "topics": [
-        "hobby-kernel",
-        "hobby-os",
-        "os-development",
-        "pico-calc"
-      ],
-      "license": "GPL-3.0",
       "homepage": ""
     },
     {
@@ -180,20 +208,6 @@
         "tkinter"
       ],
       "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-29T12:29:02Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [],
-      "license": "",
       "homepage": ""
     },
     {
