@@ -24,7 +24,7 @@ This portfolio is independently maintained for usefulness, learning and preserva
 | [HB_Computers](https://github.com/James-HoneyBadger/HB_Computers) | Kestrel and Kestrel 16 fictional 6502/65816 computer emulators |
 | [CHIP-8](https://github.com/James-HoneyBadger/CHIP-8) | COSMAC VIP emulator and CHIP-8 toolchain |
 | [HB_Briefing](https://github.com/James-HoneyBadger/HB_Briefing) | RSS/Atom news assessment and briefing toolkit |
-| [HB_PDF_Studio](https://github.com/James-HoneyBadger/HB_PDF_Studio) | PDF drawing markup and measurement; see repository for OpenAEC provenance |
+| [HB_DataSlate](https://github.com/James-HoneyBadger/HB_DataSlate) | PDF drawing markup and measurement; see repository for OpenAEC provenance |
 | [HB_Dispatch](https://github.com/James-HoneyBadger/HB_Dispatch) | Experimental local-first email archive |
 | [HB_Iowa_Small_Claims_Guide](https://github.com/James-HoneyBadger/HB_Iowa_Small_Claims_Guide) | Iowa small claims open educational curriculum; legal review pending |
 | [Portfolio website](https://github.com/James-HoneyBadger/James-HoneyBadger.github.io) | Static public repository directory |
