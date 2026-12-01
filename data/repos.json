@@ -85,7 +85,7 @@
     {
       "name": "TesseraGrid-Pico",
       "url": "https://github.com/James-HoneyBadger/TesseraGrid-Pico",
-      "description": "Native cellular automata laboratory for Mellivora OS on PicoCalc (Pico, Pico 2 and Pico 2 W). In development.",
+      "description": "Native cellular automata laboratory for Pico/OS on Clockwork PicoCalc (Pico, Pico 2 and Pico 2 W). In development.",
       "language": "",
       "stars": 1,
       "forks": 0,
@@ -97,7 +97,7 @@
         "cellular-automata",
         "embedded",
         "honey-badger-universe",
-        "mellivora-os",
+        "picoos",
         "picocalc",
         "raspberry-pi-pico"
       ],
@@ -138,7 +138,7 @@
     {
       "name": "Mellivora_OS_PicoCalc",
       "url": "https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc",
-      "description": "Keyboard-driven firmware for Clockwork PicoCalc: shell, microSD, productivity tools, BASIC, Tiny C and Forth; Pico, Pico 2 and Pico 2 W.",
+      "description": "Pico/OS — independent handheld operating environment for Clockwork PicoCalc. Shell, microSD, productivity, BASIC, Tiny C, Forth and Wi-Fi on Pico 2 W.",
       "language": "C",
       "stars": 7,
       "forks": 1,

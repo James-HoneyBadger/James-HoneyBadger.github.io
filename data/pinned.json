@@ -17,7 +17,7 @@
       "owner": "James-HoneyBadger",
       "name": "Mellivora_OS_PicoCalc",
       "url": "https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc",
-      "description": "Keyboard-driven firmware for Clockwork PicoCalc: shell, microSD, productivity tools, BASIC, Tiny C and Forth; Pico, Pico 2 and Pico 2 W.",
+      "description": "Pico/OS — independent handheld operating environment for Clockwork PicoCalc. Shell, microSD, productivity, BASIC, Tiny C, Forth and Wi-Fi on Pico 2 W.",
       "language": "C",
       "stars": 7,
       "forks": 1,
