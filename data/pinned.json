@@ -1,16 +1,16 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-11-30T18:30:16.831Z",
+  "generatedAt": "2026-12-01T01:00:35.593Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
-      "name": "Time_Warp_Universe",
-      "url": "https://github.com/James-HoneyBadger/Time_Warp_Universe",
-      "description": "A retro-computing universe: original HB-1 and HB-2 computer systems, CHIP-8, ten classic language engines, a unified debugger and hands-on computing education.",
+      "name": "Time_Warp_Studio",
+      "url": "https://github.com/James-HoneyBadger/Time_Warp_Studio",
+      "description": "A modern development studio for ten classic programming languages, with native interpreters, debugger, turtle graphics, lessons and hands-on computing education.",
       "language": "C++",
       "stars": 25,
       "forks": 1,
-      "pushedAt": "2026-11-30T03:45:08Z",
+      "pushedAt": "2026-12-01T01:00:13Z",
       "archived": false
     },
     {
@@ -21,7 +21,7 @@
       "language": "C",
       "stars": 7,
       "forks": 1,
-      "pushedAt": "2026-11-30T17:50:27Z",
+      "pushedAt": "2026-11-30T22:31:59Z",
       "archived": false
     },
     {
@@ -65,7 +65,7 @@
       "language": "Rust",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-30T18:03:12Z",
+      "pushedAt": "2026-11-30T19:22:20Z",
       "archived": false
     }
   ]

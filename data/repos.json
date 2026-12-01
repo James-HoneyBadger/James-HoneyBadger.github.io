@@ -1,7 +1,80 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-11-30T18:30:17.620Z",
+  "generatedAt": "2026-12-01T01:00:36.225Z",
   "repos": [
+    {
+      "name": "Time_Warp_Studio",
+      "url": "https://github.com/James-HoneyBadger/Time_Warp_Studio",
+      "description": "A modern development studio for ten classic programming languages, with native interpreters, debugger, turtle graphics, lessons and hands-on computing education.",
+      "language": "C++",
+      "stars": 25,
+      "forks": 1,
+      "pushedAt": "2026-12-01T01:00:13Z",
+      "createdAt": "2025-10-09T01:06:28Z",
+      "archived": false,
+      "topics": [
+        "apl",
+        "basic",
+        "comal",
+        "computer-history",
+        "debugger",
+        "focal",
+        "forth",
+        "ide",
+        "interpreter",
+        "logo",
+        "pilot",
+        "retro-computing",
+        "rexx",
+        "scheme",
+        "smalltalk",
+        "turtle-graphics"
+      ],
+      "license": "AGPL-3.0",
+      "homepage": "https://james-honeybadger.github.io/Time_Warp_Studio/"
+    },
+    {
+      "name": "Mellivora_OS_PicoCalc",
+      "url": "https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc",
+      "description": "Keyboard-driven firmware for Clockwork PicoCalc: shell, microSD, productivity tools, BASIC, Tiny C and Forth; Pico, Pico 2 and Pico 2 W.",
+      "language": "C",
+      "stars": 7,
+      "forks": 1,
+      "pushedAt": "2026-11-30T22:31:59Z",
+      "createdAt": "2026-04-16T15:48:44Z",
+      "archived": false,
+      "topics": [
+        "hobby-kernel",
+        "hobby-os",
+        "os-development",
+        "pico-calc"
+      ],
+      "license": "GPL-3.0",
+      "homepage": ""
+    },
+    {
+      "name": "HB_PDF_Studio",
+      "url": "https://github.com/James-HoneyBadger/HB_PDF_Studio",
+      "description": "HB PDF Studio — a free, open-source PDF editor for drawings, built for Linux on ARM64 (AArch64). AArch64-focused build of Open PDF Studio: markup, measuring to scale, revision compare, CAD import and MCP.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-30T20:22:17Z",
+      "createdAt": "2026-11-15T11:35:44Z",
+      "archived": false,
+      "topics": [
+        "aarch64",
+        "arm64",
+        "cad",
+        "linux",
+        "mcp",
+        "pdf-editor",
+        "rust",
+        "tauri"
+      ],
+      "license": "LGPL-3.0",
+      "homepage": ""
+    },
     {
       "name": "TesseraGrid",
       "url": "https://github.com/James-HoneyBadger/TesseraGrid",
@@ -9,7 +82,7 @@
       "language": "Rust",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-30T18:03:12Z",
+      "pushedAt": "2026-11-30T19:22:20Z",
       "createdAt": "2025-11-19T16:28:55Z",
       "archived": false,
       "topics": [
@@ -38,22 +111,17 @@
       "homepage": ""
     },
     {
-      "name": "Mellivora_OS_PicoCalc",
-      "url": "https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc",
-      "description": "Keyboard-driven firmware for Clockwork PicoCalc: shell, microSD, productivity tools, BASIC, Tiny C and Forth; Pico, Pico 2 and Pico 2 W.",
-      "language": "C",
-      "stars": 7,
-      "forks": 1,
-      "pushedAt": "2026-11-30T17:50:27Z",
-      "createdAt": "2026-04-16T15:48:44Z",
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-11-30T18:30:19Z",
+      "createdAt": "2025-12-12T14:54:30Z",
       "archived": false,
-      "topics": [
-        "hobby-kernel",
-        "hobby-os",
-        "os-development",
-        "pico-calc"
-      ],
-      "license": "GPL-3.0",
+      "topics": [],
+      "license": "",
       "homepage": ""
     },
     {
@@ -82,20 +150,6 @@
       "homepage": ""
     },
     {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-30T12:31:27Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [],
-      "license": "",
-      "homepage": ""
-    },
-    {
       "name": "James-HoneyBadger",
       "url": "https://github.com/James-HoneyBadger/James-HoneyBadger",
       "description": "",
@@ -107,41 +161,6 @@
       "archived": false,
       "topics": [],
       "license": "",
-      "homepage": ""
-    },
-    {
-      "name": "Time_Warp_Universe",
-      "url": "https://github.com/James-HoneyBadger/Time_Warp_Universe",
-      "description": "A retro-computing universe: original HB-1 and HB-2 computer systems, CHIP-8, ten classic language engines, a unified debugger and hands-on computing education.",
-      "language": "C++",
-      "stars": 25,
-      "forks": 1,
-      "pushedAt": "2026-11-30T03:45:08Z",
-      "createdAt": "2025-10-09T01:06:28Z",
-      "archived": false,
-      "topics": [
-        "apl",
-        "basic",
-        "chip8",
-        "comal",
-        "computer-architecture",
-        "computer-history",
-        "debugger",
-        "emulator",
-        "focal",
-        "forth",
-        "ide",
-        "interpreter",
-        "logo",
-        "pilot",
-        "retro-computing",
-        "rexx",
-        "scheme",
-        "smalltalk",
-        "turtle-graphics",
-        "virtual-machine"
-      ],
-      "license": "AGPL-3.0",
       "homepage": ""
     },
     {
@@ -401,29 +420,6 @@
         "qif"
       ],
       "license": "GPL-3.0",
-      "homepage": ""
-    },
-    {
-      "name": "HB_PDF_Studio",
-      "url": "https://github.com/James-HoneyBadger/HB_PDF_Studio",
-      "description": "HB PDF Studio — a free, open-source PDF editor for drawings, built for Linux on ARM64 (AArch64). AArch64-focused build of Open PDF Studio: markup, measuring to scale, revision compare, CAD import and MCP.",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-11-30T03:44:41Z",
-      "createdAt": "2026-11-15T11:35:44Z",
-      "archived": false,
-      "topics": [
-        "aarch64",
-        "arm64",
-        "cad",
-        "linux",
-        "mcp",
-        "pdf-editor",
-        "rust",
-        "tauri"
-      ],
-      "license": "LGPL-3.0",
       "homepage": ""
     },
     {
