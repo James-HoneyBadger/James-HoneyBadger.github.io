@@ -19,7 +19,7 @@ This portfolio is independently maintained for usefulness, learning and preserva
 | [HB_SunRise](https://github.com/James-HoneyBadger/HB_SunRise) | Microsoft Money MNY / MSISAM recovery and export |
 | [Ratel-Forge](https://github.com/James-HoneyBadger/Ratel-Forge) | Linux developer workstation provisioning |
 | [Mellivora_OS](https://github.com/James-HoneyBadger/Mellivora_OS) | Bare-metal x86 hobby operating system |
-| [Pico/OS](https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc) | Clockwork PicoCalc firmware for RP2040 and RP2350 |
+| [Pico/OS](https://github.com/James-HoneyBadger/PicoOS) | Clockwork PicoCalc firmware for RP2040 and RP2350 |
 | [GimletWorks](https://github.com/James-HoneyBadger/GimletWorks) | Local system administration, cryptography and metadata privacy workbench |
 | [HB_Computers](https://github.com/James-HoneyBadger/HB_Computers) | Kestrel and Kestrel 16 fictional 6502/65816 computer emulators |
 | [CHIP-8](https://github.com/James-HoneyBadger/CHIP-8) | COSMAC VIP emulator and CHIP-8 toolchain |

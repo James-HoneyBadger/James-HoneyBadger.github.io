@@ -140,7 +140,7 @@ function renderCard(repo) {
 
   return `<article class="card">
       <div class="meta">${statPills(repo)}${languageBadge(repo.language)}${archivedBadge(repo.archived)}</div>
-      <h3><a href="${safeUrl(repo.url)}" target="_blank" rel="noreferrer">${escapeHtml(repo.name === "Mellivora_OS_PicoCalc" || repo.name === "PicoOS" ? "Pico/OS" : repo.name)}</a></h3>
+      <h3><a href="${safeUrl(repo.url)}" target="_blank" rel="noreferrer">${escapeHtml(repo.name === "PicoOS" ? "Pico/OS" : repo.name)}</a></h3>
       <p class="desc">${repo.description ? escapeHtml(repo.description) : 'No description provided yet.'}</p>
       ${topics}
       <div class="meta"><span>Last push · ${timeElement(repo.pushedAt)}</span>${extras}</div>

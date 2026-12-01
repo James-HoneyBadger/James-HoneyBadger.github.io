@@ -15,8 +15,8 @@
     },
     {
       "owner": "James-HoneyBadger",
-      "name": "Mellivora_OS_PicoCalc",
-      "url": "https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc",
+      "name": "PicoOS",
+      "url": "https://github.com/James-HoneyBadger/PicoOS",
       "description": "Pico/OS — independent handheld operating environment for Clockwork PicoCalc. Shell, microSD, productivity, BASIC, Tiny C, Forth and Wi-Fi on Pico 2 W.",
       "language": "C",
       "stars": 7,
