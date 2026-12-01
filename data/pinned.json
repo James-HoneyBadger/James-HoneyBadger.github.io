@@ -1,16 +1,16 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-01T06:47:10.868Z",
+  "generatedAt": "2026-12-01T18:36:09.659Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
-      "name": "Time_Warp_Studio",
-      "url": "https://github.com/James-HoneyBadger/Time_Warp_Studio",
+      "name": "TimeWarpStudio",
+      "url": "https://github.com/James-HoneyBadger/TimeWarpStudio",
       "description": "A modern development studio for ten classic programming languages, with native interpreters, debugger, turtle graphics, lessons and hands-on computing education.",
       "language": "C++",
       "stars": 25,
       "forks": 1,
-      "pushedAt": "2026-12-01T01:00:13Z",
+      "pushedAt": "2026-12-01T15:04:25Z",
       "archived": false
     },
     {
@@ -21,18 +21,18 @@
       "language": "C",
       "stars": 7,
       "forks": 1,
-      "pushedAt": "2026-11-30T22:31:59Z",
+      "pushedAt": "2026-12-01T15:04:56Z",
       "archived": false
     },
     {
       "owner": "James-HoneyBadger",
-      "name": "Mellivora_OS",
-      "url": "https://github.com/James-HoneyBadger/Mellivora_OS",
+      "name": "MellivoraOS",
+      "url": "https://github.com/James-HoneyBadger/MellivoraOS",
       "description": "Mellivora OS is a from-scratch hobby OS that boots on real x86 hardware or in QEMU. It includes a custom HBFS v3 filesystem with permissions and xattr, ring 3 user-mode execution, a DOS-inspired interactive shell with POSIX features,",
       "language": "Assembly",
       "stars": 4,
       "forks": 0,
-      "pushedAt": "2026-12-01T02:40:33Z",
+      "pushedAt": "2026-12-01T16:58:26Z",
       "archived": false
     },
     {
@@ -43,18 +43,18 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-30T03:44:34Z",
+      "pushedAt": "2026-12-01T15:05:22Z",
       "archived": false
     },
     {
       "owner": "James-HoneyBadger",
-      "name": "Gizmo_OS",
-      "url": "https://github.com/James-HoneyBadger/Gizmo_OS",
+      "name": "GizmoOS",
+      "url": "https://github.com/James-HoneyBadger/GizmoOS",
       "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first Honey Badger Universe project.",
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-30T14:23:42Z",
+      "pushedAt": "2026-12-01T15:05:10Z",
       "archived": false
     },
     {
@@ -65,7 +65,7 @@
       "language": "Rust",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-01T03:59:09Z",
+      "pushedAt": "2026-12-01T15:04:15Z",
       "archived": false
     }
   ]
