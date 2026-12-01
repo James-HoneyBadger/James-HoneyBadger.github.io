@@ -1,4 +1,4 @@
-# Honey Badger Universe — continuity and project identity
+# Honey Badger Universe LLC — continuity and project identity
 
 This portfolio is independently maintained for usefulness, learning and preservation, not growth targets. Public development is not a promise of support or a formal release. The individual repository's license and documentation govern; this index grants no additional rights.
 
