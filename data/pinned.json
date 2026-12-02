@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-01T18:36:09.659Z",
+  "generatedAt": "2026-12-02T00:56:35.813Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
@@ -10,7 +10,7 @@
       "language": "C++",
       "stars": 25,
       "forks": 1,
-      "pushedAt": "2026-12-01T15:04:25Z",
+      "pushedAt": "2026-12-01T22:04:20Z",
       "archived": false
     },
     {
@@ -21,7 +21,7 @@
       "language": "C",
       "stars": 7,
       "forks": 1,
-      "pushedAt": "2026-12-01T15:04:56Z",
+      "pushedAt": "2026-12-01T22:04:20Z",
       "archived": false
     },
     {
@@ -32,7 +32,7 @@
       "language": "Assembly",
       "stars": 4,
       "forks": 0,
-      "pushedAt": "2026-12-01T16:58:26Z",
+      "pushedAt": "2026-12-01T22:04:21Z",
       "archived": false
     },
     {
@@ -43,18 +43,18 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-01T15:05:22Z",
+      "pushedAt": "2026-12-01T22:04:47Z",
       "archived": false
     },
     {
       "owner": "James-HoneyBadger",
       "name": "GizmoOS",
       "url": "https://github.com/James-HoneyBadger/GizmoOS",
-      "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first Honey Badger Universe LLC project.",
+      "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first Honey Badger Universe project.",
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-01T15:05:10Z",
+      "pushedAt": "2026-12-01T22:04:22Z",
       "archived": false
     },
     {
@@ -65,7 +65,7 @@
       "language": "Rust",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-01T15:04:15Z",
+      "pushedAt": "2026-12-01T22:04:19Z",
       "archived": false
     }
   ]
