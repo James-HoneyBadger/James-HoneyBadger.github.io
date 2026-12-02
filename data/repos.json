@@ -1,10 +1,24 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-02T00:56:36.396Z",
+  "generatedAt": "2026-12-02T06:46:28.581Z",
   "repos": [
     {
-      "name": "HB_DataSlate",
-      "url": "https://github.com/James-HoneyBadger/HB_DataSlate",
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-02T00:56:38Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [],
+      "license": "",
+      "homepage": ""
+    },
+    {
+      "name": "HB_PDF_Studio",
+      "url": "https://github.com/James-HoneyBadger/HB_PDF_Studio",
       "description": "HB DataSlate — open-source PDF and drawing workstation for Linux ARM64. Markup, scale measurements, revision comparison, CAD import and MCP.",
       "language": "JavaScript",
       "stars": 1,
@@ -195,20 +209,6 @@
         "vue"
       ],
       "license": "GPL-3.0",
-      "homepage": ""
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-01T22:04:21Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [],
-      "license": "",
       "homepage": ""
     },
     {
