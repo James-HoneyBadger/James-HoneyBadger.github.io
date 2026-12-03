@@ -1,7 +1,63 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-02T18:37:40.993Z",
+  "generatedAt": "2026-12-03T00:59:00.103Z",
   "repos": [
+    {
+      "name": "James-HoneyBadger",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger",
+      "description": "Honey Badger Universe LLC — independent, local-first software, retro computing and open-source projects.",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-02T23:15:19Z",
+      "createdAt": "2026-11-28T17:51:58Z",
+      "archived": false,
+      "topics": [
+        "open-source",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
+    {
+      "name": "TesseraGridPico",
+      "url": "https://github.com/James-HoneyBadger/TesseraGridPico",
+      "description": "Native cellular automata laboratory for Pico/OS on Clockwork PicoCalc (Pico, Pico 2 and Pico 2 W). In development.",
+      "language": "",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-02T18:52:46Z",
+      "createdAt": "2026-12-01T01:37:59Z",
+      "archived": false,
+      "topics": [
+        "artificial-life",
+        "cellular-automata",
+        "embedded",
+        "honey-badger-universe",
+        "picocalc",
+        "picoos",
+        "raspberry-pi-pico"
+      ],
+      "license": "GPL-3.0",
+      "homepage": ""
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Honey Badger Universe LLC — independent software portfolio and project directory.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-02T18:37:43Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
     {
       "name": "TesseraGrid",
       "url": "https://github.com/James-HoneyBadger/TesseraGrid",
@@ -38,23 +94,9 @@
       "homepage": ""
     },
     {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-02T12:40:18Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [],
-      "license": "",
-      "homepage": ""
-    },
-    {
       "name": "HB_PDF_Studio",
       "url": "https://github.com/James-HoneyBadger/HB_PDF_Studio",
-      "description": "HB DataSlate — open-source PDF and drawing workstation for Linux ARM64. Markup, scale measurements, revision comparison, CAD import and MCP.",
+      "description": "HB PDF Studio — open-source PDF and drawing workstation for Linux ARM64. Markup, scale measurements, revision comparison, CAD import and MCP.",
       "language": "JavaScript",
       "stars": 1,
       "forks": 0,
@@ -65,8 +107,10 @@
         "aarch64",
         "arm64",
         "cad",
+        "document-editor",
         "linux",
         "mcp",
+        "pdf",
         "pdf-editor",
         "rust",
         "tauri"
@@ -87,12 +131,15 @@
       "topics": [
         "cli",
         "data-rec",
+        "data-recovery",
         "golang",
         "jet4",
         "mbf",
         "microsof-money",
+        "microsoft-money",
         "mny",
         "msisam",
+        "offline",
         "personal-finance",
         "qif"
       ],
@@ -112,7 +159,9 @@
       "topics": [
         "archive",
         "cryptography",
+        "digital-preservation",
         "email",
+        "email-archive",
         "evidence",
         "fts5",
         "imap",
@@ -131,43 +180,25 @@
     {
       "name": "HB_IowaSmallClaimsGuide",
       "url": "https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide",
-      "description": "",
+      "description": "Independent open educational resources for understanding Iowa small claims court. Educational material only; not legal advice.",
       "language": "",
       "stars": 1,
       "forks": 0,
       "pushedAt": "2026-12-01T22:04:22Z",
       "createdAt": "2026-11-26T02:57:16Z",
       "archived": false,
-      "topics": [],
-      "license": "NOASSERTION",
-      "homepage": ""
-    },
-    {
-      "name": "TesseraGridPico",
-      "url": "https://github.com/James-HoneyBadger/TesseraGridPico",
-      "description": "Native cellular automata laboratory for Pico/OS on Clockwork PicoCalc (Pico, Pico 2 and Pico 2 W). In development.",
-      "language": "",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-01T22:04:22Z",
-      "createdAt": "2026-12-01T01:37:59Z",
-      "archived": false,
       "topics": [
-        "artificial-life",
-        "cellular-automata",
-        "embedded",
-        "honey-badger-universe",
-        "picocalc",
-        "picoos",
-        "raspberry-pi-pico"
+        "iowa",
+        "legal-literacy",
+        "open-educational-resources"
       ],
-      "license": "GPL-3.0",
+      "license": "NOASSERTION",
       "homepage": ""
     },
     {
       "name": "GizmoOS",
       "url": "https://github.com/James-HoneyBadger/GizmoOS",
-      "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first Honey Badger Universe project.",
+      "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first Honey Badger Universe LLC project.",
       "language": "Python",
       "stars": 1,
       "forks": 0,
@@ -204,6 +235,7 @@
         "desktop-app",
         "electron",
         "golang",
+        "local-first",
         "microsoft-money-files",
         "money-management",
         "multi-currency",
@@ -241,10 +273,12 @@
         "os-development",
         "osdev",
         "qemu",
-        "tcp-ip"
+        "retrocomputing",
+        "tcp-ip",
+        "x86"
       ],
       "license": "GPL-3.0",
-      "homepage": "https://github.com/James-HoneyBadger/Mellivora_OS#readme"
+      "homepage": "https://github.com/James-HoneyBadger/MellivoraOS#readme"
     },
     {
       "name": "TimeWarpStudio",
@@ -268,7 +302,9 @@
         "interpreter",
         "logo",
         "pilot",
+        "programming-languages",
         "retro-computing",
+        "retrocomputing",
         "rexx",
         "scheme",
         "smalltalk",
@@ -280,7 +316,7 @@
     {
       "name": "PicoOS",
       "url": "https://github.com/James-HoneyBadger/PicoOS",
-      "description": "Pico/OS — independent handheld operating environment for Clockwork PicoCalc. Shell, microSD, productivity, BASIC, Tiny C, Forth and Wi-Fi on Pico 2 W.",
+      "description": "Pico/OS — independent handheld operating environment for Clockwork PicoCalc. Shell, microSD, productivity, BASIC, Tiny C, Forth; Pico 2 W networking in qualification.",
       "language": "C",
       "stars": 7,
       "forks": 1,
@@ -288,12 +324,15 @@
       "createdAt": "2026-04-16T15:48:44Z",
       "archived": false,
       "topics": [
+        "embedded",
         "hobby-kernel",
         "hobby-os",
+        "operating-system",
         "os-development",
         "pico-calc",
         "picocalc",
-        "picoos"
+        "picoos",
+        "raspberry-pi-pico"
       ],
       "license": "GPL-3.0",
       "homepage": ""
@@ -326,6 +365,34 @@
       "homepage": "https://github.com/James-HoneyBadger/GulfOfMexico/blob/main/docs/LANGUAGE_REFERENCE.md"
     },
     {
+      "name": "LashonStudio",
+      "url": "https://github.com/James-HoneyBadger/LashonStudio",
+      "description": "Lashon is a full-stack programming language construction framework. Define a PEG grammar — either in text notation or via a fluent Python API — and immediately get a working parser, an abstract syntax tree, and code generators targeting Python, C, WebAssembly, and LLVM IR. ",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-01T22:04:18Z",
+      "createdAt": "2025-12-03T22:04:35Z",
+      "archived": false,
+      "topics": [
+        "ast",
+        "code-generation",
+        "compiler",
+        "language-design",
+        "llvm-ir",
+        "parser",
+        "peg-parser",
+        "programming-language",
+        "programming-languages",
+        "python",
+        "repl",
+        "transpiler",
+        "webassembly"
+      ],
+      "license": "MIT",
+      "homepage": "https://james-honeybadger.github.io/LashonStudio/"
+    },
+    {
       "name": "LoreSmith",
       "url": "https://github.com/James-HoneyBadger/LoreSmith",
       "description": "A high-performance text-based adventure game engine and development suite written in Rust. Create, edit, and play interactive fiction adventures with a CLI player, TUI editor, and GPU-accelerated GUI editor.",
@@ -345,33 +412,7 @@
         "tui"
       ],
       "license": "MIT",
-      "homepage": "https://github.com/James-HoneyBadger/SagaCraft/releases/latest"
-    },
-    {
-      "name": "LashonStudio",
-      "url": "https://github.com/James-HoneyBadger/LashonStudio",
-      "description": "Lashon is a full-stack programming language construction framework. Define a PEG grammar — either in text notation or via a fluent Python API — and immediately get a working parser, an abstract syntax tree, and code generators targeting Python, C, WebAssembly, and LLVM IR. ",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-01T22:04:18Z",
-      "createdAt": "2025-12-03T22:04:35Z",
-      "archived": false,
-      "topics": [
-        "ast",
-        "code-generation",
-        "compiler",
-        "language-design",
-        "llvm-ir",
-        "peg-parser",
-        "programming-language",
-        "python",
-        "repl",
-        "transpiler",
-        "webassembly"
-      ],
-      "license": "MIT",
-      "homepage": "https://james-honeybadger.github.io/LashonStudio/"
+      "homepage": "https://github.com/James-HoneyBadger/LoreSmith/releases/latest"
     },
     {
       "name": "Iago",
@@ -431,7 +472,7 @@
         "vintage"
       ],
       "license": "MIT",
-      "homepage": "https://github.com/James-HoneyBadger/Time_Warp_Classic/releases/latest"
+      "homepage": "https://github.com/James-HoneyBadger/TimeWarpClassic/releases/latest"
     },
     {
       "name": "RatelForge",
@@ -463,20 +504,24 @@
         "void-linux"
       ],
       "license": "MIT",
-      "homepage": "https://github.com/James-HoneyBadger/Ratel-Forge/blob/main/docs/USER_MANUAL.md"
+      "homepage": "https://github.com/James-HoneyBadger/RatelForge/blob/main/docs/USER_MANUAL.md"
     },
     {
-      "name": "James-HoneyBadger",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger",
-      "description": "",
-      "language": "",
-      "stars": 0,
+      "name": "GimletWorks",
+      "url": "https://github.com/James-HoneyBadger/GimletWorks",
+      "description": "One workbench for system administration, cryptography, and metadata privacy.",
+      "language": "TypeScript",
+      "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-01T22:04:17Z",
-      "createdAt": "2026-11-28T17:51:58Z",
+      "pushedAt": "2026-12-01T22:04:16Z",
+      "createdAt": "2026-10-23T16:20:09Z",
       "archived": false,
-      "topics": [],
-      "license": "",
+      "topics": [
+        "cryptography",
+        "privacy",
+        "system-administration"
+      ],
+      "license": "MIT",
       "homepage": ""
     },
     {
@@ -499,6 +544,7 @@
         "osint",
         "python",
         "regulatory",
+        "research",
         "rss",
         "sqlite",
         "tkinter"
@@ -507,22 +553,19 @@
       "homepage": "https://james-honeybadger.github.io/HB_Sentinel/"
     },
     {
-      "name": "HB_Kestrel",
-      "url": "https://github.com/James-HoneyBadger/HB_Kestrel",
-      "description": "Two fictional retro computers: Kestrel (1982, 6502) and Kestrel 16 (1992, 65816). Rust emulator, machine-code ROMs, BASIC, assemblers, cartridges and manuals.",
-      "language": "Rust",
+      "name": "CHIP8",
+      "url": "https://github.com/James-HoneyBadger/CHIP8",
+      "description": "A COSMAC VIP emulator with a complete CHIP-8 system: the CDP1802 and the 1977 interpreter as firmware, a linker, a standard library, twenty-three programs, and a desktop application — all in Python.",
+      "language": "Python",
       "stars": 1,
       "forks": 0,
       "pushedAt": "2026-12-01T22:04:16Z",
-      "createdAt": "2026-11-01T12:49:32Z",
+      "createdAt": "2026-11-01T13:02:10Z",
       "archived": false,
       "topics": [
-        "6502",
-        "65816",
-        "basic",
-        "emulator",
-        "retrocomputing",
-        "rust"
+        "chip8",
+        "cosmac-vip",
+        "emulator"
       ],
       "license": "MIT",
       "homepage": ""
@@ -537,21 +580,10 @@
       "pushedAt": "2026-12-01T22:04:16Z",
       "createdAt": "2026-08-28T02:34:46Z",
       "archived": false,
-      "topics": [],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "CHIP8",
-      "url": "https://github.com/James-HoneyBadger/CHIP8",
-      "description": "A COSMAC VIP emulator with a complete CHIP-8 system: the CDP1802 and the 1977 interpreter as firmware, a linker, a standard library, twenty-three programs, and a desktop application — all in Python.",
-      "language": "Python",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-01T22:04:16Z",
-      "createdAt": "2026-11-01T13:02:10Z",
-      "archived": false,
-      "topics": [],
+      "topics": [
+        "basic",
+        "programming-language"
+      ],
       "license": "MIT",
       "homepage": ""
     },
@@ -576,19 +608,26 @@
         "virtual-pet"
       ],
       "license": "MIT",
-      "homepage": "https://github.com/James-HoneyBadger/Pebble_Pal"
+      "homepage": "https://github.com/James-HoneyBadger/PebblePal"
     },
     {
-      "name": "GimletWorks",
-      "url": "https://github.com/James-HoneyBadger/GimletWorks",
-      "description": "One workbench for system administration, cryptography, and metadata privacy.",
-      "language": "TypeScript",
+      "name": "HB_Kestrel",
+      "url": "https://github.com/James-HoneyBadger/HB_Kestrel",
+      "description": "Two fictional retro computers: Kestrel (1982, 6502) and Kestrel 16 (1992, 65816). Rust emulator, machine-code ROMs, BASIC, assemblers, cartridges and manuals.",
+      "language": "Rust",
       "stars": 1,
       "forks": 0,
       "pushedAt": "2026-12-01T22:04:16Z",
-      "createdAt": "2026-10-23T16:20:09Z",
+      "createdAt": "2026-11-01T12:49:32Z",
       "archived": false,
-      "topics": [],
+      "topics": [
+        "6502",
+        "65816",
+        "basic",
+        "emulator",
+        "retrocomputing",
+        "rust"
+      ],
       "license": "MIT",
       "homepage": ""
     }
