@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-04T06:35:05.408Z",
+  "generatedAt": "2026-12-04T18:29:18.597Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
@@ -17,11 +17,11 @@
       "owner": "James-HoneyBadger",
       "name": "PicoOS",
       "url": "https://github.com/James-HoneyBadger/PicoOS",
-      "description": "Pico/OS — independent handheld operating environment for Clockwork PicoCalc. Shell, microSD, productivity, BASIC, Tiny C, Forth; Pico 2 W networking in qualification.",
+      "description": "Pico/OS by Honey Badger Universe LLC — open-source Clockwork PicoCalc environment with RASH, BITE apps, BASIC, Tiny C, Forth, microSD, 16-color Paint and Pico 2 W Wi-Fi.",
       "language": "C",
       "stars": 7,
       "forks": 1,
-      "pushedAt": "2026-12-04T04:42:21Z",
+      "pushedAt": "2026-12-04T15:33:52Z",
       "archived": false
     },
     {
