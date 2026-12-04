@@ -1,7 +1,24 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-03T18:35:01.347Z",
+  "generatedAt": "2026-12-04T01:13:24.726Z",
   "repos": [
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Honey Badger Universe LLC — independent software portfolio and project directory.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-03T18:35:03Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
     {
       "name": "TimeWarpStudio",
       "url": "https://github.com/James-HoneyBadger/TimeWarpStudio",
@@ -62,23 +79,6 @@
       "topics": [],
       "license": "MIT",
       "homepage": ""
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Honey Badger Universe LLC — independent software portfolio and project directory.",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-03T12:41:01Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "",
-      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "James-HoneyBadger",
