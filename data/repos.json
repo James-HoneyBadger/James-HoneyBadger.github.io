@@ -1,24 +1,7 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-05T12:29:33.172Z",
+  "generatedAt": "2026-12-05T18:27:18.452Z",
   "repos": [
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Honey Badger Universe LLC — independent software portfolio and project directory.",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-05T06:32:48Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "",
-      "homepage": "https://james-honeybadger.github.io/"
-    },
     {
       "name": "GizmoOS",
       "url": "https://github.com/James-HoneyBadger/GizmoOS",
@@ -26,7 +9,7 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-05T04:55:48Z",
+      "pushedAt": "2026-12-05T14:16:48Z",
       "createdAt": "2026-11-30T00:45:32Z",
       "archived": false,
       "topics": [
@@ -43,6 +26,50 @@
       ],
       "license": "GPL-3.0",
       "homepage": ""
+    },
+    {
+      "name": "HoneyLedger",
+      "url": "https://github.com/James-HoneyBadger/HoneyLedger",
+      "description": "Honey Ledger is a self-contained Electron desktop application for individuals who want full control over their financial data. And loads MicroSoft Money files!",
+      "language": "Go",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-05T13:03:18Z",
+      "createdAt": "2026-03-07T21:10:50Z",
+      "archived": false,
+      "topics": [
+        "budgeting",
+        "desktop-app",
+        "electron",
+        "golang",
+        "local-first",
+        "microsoft-money-files",
+        "money-management",
+        "multi-currency",
+        "personal-finance",
+        "self-hosted",
+        "sqlite",
+        "vue"
+      ],
+      "license": "GPL-3.0",
+      "homepage": ""
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Honey Badger Universe LLC — independent software portfolio and project directory.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-05T12:29:35Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "TesseraGridPico",
@@ -386,33 +413,6 @@
         "open-educational-resources"
       ],
       "license": "NOASSERTION",
-      "homepage": ""
-    },
-    {
-      "name": "HoneyLedger",
-      "url": "https://github.com/James-HoneyBadger/HoneyLedger",
-      "description": "Honey Ledger is a self-contained Electron desktop application for individuals who want full control over their financial data. And loads MicroSoft Money files!",
-      "language": "Go",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-01T22:04:21Z",
-      "createdAt": "2026-03-07T21:10:50Z",
-      "archived": false,
-      "topics": [
-        "budgeting",
-        "desktop-app",
-        "electron",
-        "golang",
-        "local-first",
-        "microsoft-money-files",
-        "money-management",
-        "multi-currency",
-        "personal-finance",
-        "self-hosted",
-        "sqlite",
-        "vue"
-      ],
-      "license": "GPL-3.0",
       "homepage": ""
     },
     {
