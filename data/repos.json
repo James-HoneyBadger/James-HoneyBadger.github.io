@@ -1,15 +1,15 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-05T18:27:18.452Z",
+  "generatedAt": "2026-12-06T00:45:16.628Z",
   "repos": [
     {
       "name": "GizmoOS",
       "url": "https://github.com/James-HoneyBadger/GizmoOS",
       "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first Honey Badger Universe LLC project.",
-      "language": "Python",
+      "language": "C",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-05T14:16:48Z",
+      "pushedAt": "2026-12-05T23:52:55Z",
       "createdAt": "2026-11-30T00:45:32Z",
       "archived": false,
       "topics": [
@@ -26,6 +26,37 @@
       ],
       "license": "GPL-3.0",
       "homepage": ""
+    },
+    {
+      "name": "TesseraGrid_GizmoOS",
+      "url": "https://github.com/James-HoneyBadger/TesseraGrid_GizmoOS",
+      "description": "Native Conway Life for GizmoOS on RP6502",
+      "language": "Assembly",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-05T23:27:07Z",
+      "createdAt": "2026-12-05T23:24:59Z",
+      "archived": false,
+      "topics": [],
+      "license": "GPL-3.0",
+      "homepage": ""
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Honey Badger Universe LLC — independent software portfolio and project directory.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-05T18:27:20Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "HoneyLedger",
@@ -55,25 +86,8 @@
       "homepage": ""
     },
     {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Honey Badger Universe LLC — independent software portfolio and project directory.",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-05T12:29:35Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "",
-      "homepage": "https://james-honeybadger.github.io/"
-    },
-    {
-      "name": "TesseraGridPico",
-      "url": "https://github.com/James-HoneyBadger/TesseraGridPico",
+      "name": "TesseraGrid_PicoOS",
+      "url": "https://github.com/James-HoneyBadger/TesseraGrid_PicoOS",
       "description": "Native cellular automata laboratory for Pico/OS on Clockwork PicoCalc (Pico, Pico 2 and Pico 2 W). In development.",
       "language": "",
       "stars": 1,
@@ -586,24 +600,6 @@
       "homepage": "https://github.com/James-HoneyBadger/TimeWarpClassic/releases/latest"
     },
     {
-      "name": "GimletWorks",
-      "url": "https://github.com/James-HoneyBadger/GimletWorks",
-      "description": "One workbench for system administration, cryptography, and metadata privacy.",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "pushedAt": "2026-12-01T22:04:16Z",
-      "createdAt": "2026-10-23T16:20:09Z",
-      "archived": false,
-      "topics": [
-        "cryptography",
-        "privacy",
-        "system-administration"
-      ],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
       "name": "CHIP8",
       "url": "https://github.com/James-HoneyBadger/CHIP8",
       "description": "A COSMAC VIP emulator with a complete CHIP-8 system: the CDP1802 and the 1977 interpreter as firmware, a linker, a standard library, twenty-three programs, and a desktop application — all in Python.",
@@ -617,6 +613,24 @@
         "chip8",
         "cosmac-vip",
         "emulator"
+      ],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "GimletWorks",
+      "url": "https://github.com/James-HoneyBadger/GimletWorks",
+      "description": "One workbench for system administration, cryptography, and metadata privacy.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-01T22:04:16Z",
+      "createdAt": "2026-10-23T16:20:09Z",
+      "archived": false,
+      "topics": [
+        "cryptography",
+        "privacy",
+        "system-administration"
       ],
       "license": "MIT",
       "homepage": ""
