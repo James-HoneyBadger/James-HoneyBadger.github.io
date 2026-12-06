@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-06T06:32:43.372Z",
+  "generatedAt": "2026-12-06T18:27:03.266Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
@@ -19,7 +19,7 @@
       "url": "https://github.com/James-HoneyBadger/Pico_OS",
       "description": "Pico/OS by Honey Badger Universe LLC — open-source Clockwork PicoCalc environment with RASH, BITE apps, BASIC, Tiny C, Forth, microSD, 16-color Paint and Pico 2 W Wi-Fi.",
       "language": "C",
-      "stars": 7,
+      "stars": 6,
       "forks": 1,
       "pushedAt": "2026-12-06T04:41:25Z",
       "archived": false
@@ -30,7 +30,7 @@
       "url": "https://github.com/James-HoneyBadger/Mellivora_OS",
       "description": "Mellivora OS is a from-scratch hobby OS that boots on real x86 hardware or in QEMU. It includes a custom HBFS v3 filesystem with permissions and xattr, ring 3 user-mode execution, a DOS-inspired interactive shell with POSIX features,",
       "language": "Assembly",
-      "stars": 4,
+      "stars": 3,
       "forks": 0,
       "pushedAt": "2026-12-06T04:41:20Z",
       "archived": false
@@ -41,7 +41,7 @@
       "url": "https://github.com/James-HoneyBadger/HB_Continuum",
       "description": "Local-first personal archive and historical research workstation: email, documents and social exports; SQLCipher encryption; optional local AI",
       "language": "Python",
-      "stars": 1,
+      "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-06T03:29:08Z",
       "archived": false
@@ -52,7 +52,7 @@
       "url": "https://github.com/James-HoneyBadger/Gizmo_OS",
       "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first Honey Badger Universe LLC project.",
       "language": "C",
-      "stars": 1,
+      "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-06T04:35:17Z",
       "archived": false
@@ -63,7 +63,7 @@
       "url": "https://github.com/James-HoneyBadger/TesseraGrid",
       "description": "A fast, native cellular automata laboratory built with Rust and egui. Explore 11 automaton modes, interactive visualization, scientific analysis, and reproducible experiments through a unified GUI and headless CLI. MIT licensed.",
       "language": "Rust",
-      "stars": 1,
+      "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-06T04:38:34Z",
       "archived": false
