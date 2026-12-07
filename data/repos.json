@@ -1,7 +1,24 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-07T06:46:00.990Z",
+  "generatedAt": "2026-12-07T12:31:47.415Z",
   "repos": [
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Honey Badger Universe LLC — independent software portfolio and project directory.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-07T06:46:02Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
     {
       "name": "Mellivora_OS",
       "url": "https://github.com/James-HoneyBadger/Mellivora_OS",
@@ -283,23 +300,6 @@
       ],
       "license": "GPL-3.0",
       "homepage": ""
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Honey Badger Universe LLC — independent software portfolio and project directory.",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T00:45:26Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "",
-      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "TesseraGrid_Debian_GNU_Hurd",
