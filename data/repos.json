@@ -5,7 +5,7 @@
     {
       "name": "James-HoneyBadger.github.io",
       "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Honey Badger Universe LLC — independent software portfolio and project directory.",
+      "description": "Personal GitHub project directory.",
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
@@ -138,28 +138,6 @@
       "homepage": ""
     },
     {
-      "name": "TesseraGrid_PicoOS",
-      "url": "https://github.com/James-HoneyBadger/TesseraGrid_PicoOS",
-      "description": "Native cellular automata laboratory for Pico/OS on Clockwork PicoCalc (Pico, Pico 2 and Pico 2 W). In development.",
-      "language": "C",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T03:06:22Z",
-      "createdAt": "2026-12-01T01:37:59Z",
-      "archived": false,
-      "topics": [
-        "artificial-life",
-        "cellular-automata",
-        "embedded",
-        "honey-badger-universe",
-        "picocalc",
-        "picoos",
-        "raspberry-pi-pico"
-      ],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
       "name": "RatelForge",
       "url": "https://github.com/James-HoneyBadger/RatelForge",
       "description": "Fearless Linux provisioning for application developers: language toolchains, a modern CLI toolkit, shell and Git settings, and developer utilities across seven distribution families. Never touches your desktop, display manager, or login.",
@@ -190,137 +168,6 @@
       ],
       "license": "MIT",
       "homepage": "https://github.com/James-HoneyBadger/RatelForge/blob/main/docs/USER_MANUAL.md"
-    },
-    {
-      "name": "HB_Continuum",
-      "url": "https://github.com/James-HoneyBadger/HB_Continuum",
-      "description": "Local-first personal archive and historical research workstation: email, documents and social exports; SQLCipher encryption; optional local AI",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T02:58:47Z",
-      "createdAt": "2026-11-25T20:46:02Z",
-      "archived": false,
-      "topics": [
-        "archive",
-        "cryptography",
-        "digital-preservation",
-        "email",
-        "email-archive",
-        "evidence",
-        "fts5",
-        "imap",
-        "local-first",
-        "mcp",
-        "ollama",
-        "python",
-        "sqlcipher",
-        "sqlite",
-        "tauri",
-        "vue"
-      ],
-      "license": "GPL-3.0",
-      "homepage": ""
-    },
-    {
-      "name": "TesseraGrid_BSD",
-      "url": "https://github.com/James-HoneyBadger/TesseraGrid_BSD",
-      "description": "Native Rust/egui cellular automaton simulator for BSD. FreeBSD 15.1 ARM64 tested; graphical and headless simulation, native packages. Honey Badger Universe LLC.",
-      "language": "Rust",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T02:58:19Z",
-      "createdAt": "2026-12-03T13:57:04Z",
-      "archived": false,
-      "topics": [
-        "arm64",
-        "bsd",
-        "cellular-automata",
-        "egui",
-        "freebsd",
-        "game-of-life",
-        "open-source",
-        "rust",
-        "simulation"
-      ],
-      "license": "MIT",
-      "homepage": "https://github.com/James-HoneyBadger/TesseraGrid_BSD/releases/latest"
-    },
-    {
-      "name": "HB_SunRise",
-      "url": "https://github.com/James-HoneyBadger/HB_SunRise",
-      "description": "Resurrect decades-old Microsoft Money (.mny / .mbf) files natively on Windows, macOS, and Linux — zero dependencies, 100% offline.",
-      "language": "Go",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T02:48:11Z",
-      "createdAt": "2026-11-23T14:17:08Z",
-      "archived": false,
-      "topics": [
-        "cli",
-        "data-rec",
-        "data-recovery",
-        "golang",
-        "jet4",
-        "mbf",
-        "microsof-money",
-        "microsoft-money",
-        "mny",
-        "msisam",
-        "offline",
-        "personal-finance",
-        "qif"
-      ],
-      "license": "GPL-3.0",
-      "homepage": ""
-    },
-    {
-      "name": "HoneyLedger",
-      "url": "https://github.com/James-HoneyBadger/HoneyLedger",
-      "description": "Honey Ledger is a self-contained Electron desktop application for individuals who want full control over their financial data. And loads MicroSoft Money files!",
-      "language": "Go",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T01:41:42Z",
-      "createdAt": "2026-03-07T21:10:50Z",
-      "archived": false,
-      "topics": [
-        "budgeting",
-        "desktop-app",
-        "electron",
-        "golang",
-        "local-first",
-        "microsoft-money-files",
-        "money-management",
-        "multi-currency",
-        "personal-finance",
-        "self-hosted",
-        "sqlite",
-        "vue"
-      ],
-      "license": "GPL-3.0",
-      "homepage": ""
-    },
-    {
-      "name": "TesseraGrid_Debian_GNU_Hurd",
-      "url": "https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd",
-      "description": "Native cellular automata simulator for Debian GNU/Hurd (i386), written in Rust with an X11 GUI and CLI. Honey Badger Universe LLC.",
-      "language": "Rust",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T21:38:10Z",
-      "createdAt": "2026-12-03T13:58:16Z",
-      "archived": false,
-      "topics": [
-        "cellular-automata",
-        "debian",
-        "gnu-hurd",
-        "rust",
-        "tesseragrid",
-        "x11"
-      ],
-      "license": "MIT",
-      "homepage": "https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd/releases"
     },
     {
       "name": "Time_Warp_Classic",
@@ -457,24 +304,6 @@
       "homepage": ""
     },
     {
-      "name": "HB_Citadel",
-      "url": "https://github.com/James-HoneyBadger/HB_Citadel",
-      "description": "One workbench for system administration, cryptography, and metadata privacy.",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T13:47:11Z",
-      "createdAt": "2026-10-23T16:20:09Z",
-      "archived": false,
-      "topics": [
-        "cryptography",
-        "privacy",
-        "system-administration"
-      ],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
       "name": "HB_IowaSmallClaimsGuide",
       "url": "https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide",
       "description": "Independent open educational resources for understanding Iowa small claims court. Educational material only; not legal advice.",
@@ -490,55 +319,6 @@
         "open-educational-resources"
       ],
       "license": "NOASSERTION",
-      "homepage": ""
-    },
-    {
-      "name": "HB_Link",
-      "url": "https://github.com/James-HoneyBadger/HB_Link",
-      "description": "Local communications, development and management hub for Honey Badger Universe systems",
-      "language": "C",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T04:46:12Z",
-      "createdAt": "2026-12-06T03:08:01Z",
-      "archived": false,
-      "topics": [],
-      "license": "GPL-3.0",
-      "homepage": ""
-    },
-    {
-      "name": "TesseraGrid",
-      "url": "https://github.com/James-HoneyBadger/TesseraGrid",
-      "description": "A fast, native cellular automata laboratory built with Rust and egui. Explore 11 automaton modes, interactive visualization, scientific analysis, and reproducible experiments through a unified GUI and headless CLI. MIT licensed.",
-      "language": "Rust",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T04:38:34Z",
-      "createdAt": "2025-11-19T16:28:55Z",
-      "archived": false,
-      "topics": [
-        "artificial-life",
-        "cellular-automata",
-        "complex-systems",
-        "computational-science",
-        "conways-game-of-life",
-        "cross-platform",
-        "educational-software",
-        "egui",
-        "emergent-behavior",
-        "game-of-life",
-        "honey-badger-universe",
-        "langtons-ant",
-        "open-source",
-        "reproducibility",
-        "rust",
-        "scientific-computing",
-        "simulation",
-        "visualization",
-        "wireworld",
-        "wolfram"
-      ],
-      "license": "MIT",
       "homepage": ""
     },
     {
@@ -565,34 +345,6 @@
       ],
       "license": "GPL-3.0",
       "homepage": ""
-    },
-    {
-      "name": "HB_Sentinel",
-      "url": "https://github.com/James-HoneyBadger/HB_Sentinel",
-      "description": "Local-first RSS/Atom signal monitor: grades what matters, verifies flagged items, keeps dossiers and cited reports. GUI, TUI, web, CLI, WASM.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T04:28:57Z",
-      "createdAt": "2026-11-13T14:37:32Z",
-      "archived": false,
-      "topics": [
-        "atom",
-        "cli",
-        "compliance",
-        "litigation",
-        "local-first",
-        "news-monitor",
-        "osint",
-        "python",
-        "regulatory",
-        "research",
-        "rss",
-        "sqlite",
-        "tkinter"
-      ],
-      "license": "MIT",
-      "homepage": "https://james-honeybadger.github.io/HB_Sentinel/"
     },
     {
       "name": "Time_Warp_Studio",
@@ -688,27 +440,6 @@
       "topics": [
         "basic",
         "programming-language"
-      ],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "HB_Kestrel",
-      "url": "https://github.com/James-HoneyBadger/HB_Kestrel",
-      "description": "Two fictional retro computers: Kestrel (1982, 6502) and Kestrel 16 (1992, 65816). Rust emulator, machine-code ROMs, BASIC, assemblers, cartridges and manuals.",
-      "language": "Rust",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T03:27:41Z",
-      "createdAt": "2026-11-01T12:49:32Z",
-      "archived": false,
-      "topics": [
-        "6502",
-        "65816",
-        "basic",
-        "emulator",
-        "retrocomputing",
-        "rust"
       ],
       "license": "MIT",
       "homepage": ""

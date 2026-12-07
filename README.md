@@ -92,4 +92,4 @@ Tooling (`npm ci` once):
 
 Site: https://james-honeybadger.github.io
 
-Part of the [Honey Badger Universe workshop](https://github.com/James-HoneyBadger/James-HoneyBadger#philosophy--open-source-commitment). Built for curiosity; shared for anyone interested.
+This personal site is separate from [Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC).

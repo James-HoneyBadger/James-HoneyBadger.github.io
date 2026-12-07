@@ -37,17 +37,6 @@
     },
     {
       "owner": "James-HoneyBadger",
-      "name": "HB_Continuum",
-      "url": "https://github.com/James-HoneyBadger/HB_Continuum",
-      "description": "Local-first personal archive and historical research workstation: email, documents and social exports; SQLCipher encryption; optional local AI",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T02:58:47Z",
-      "archived": false
-    },
-    {
-      "owner": "James-HoneyBadger",
       "name": "Gizmo_OS",
       "url": "https://github.com/James-HoneyBadger/Gizmo_OS",
       "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first Honey Badger Universe LLC project.",
@@ -55,17 +44,6 @@
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-06T04:35:17Z",
-      "archived": false
-    },
-    {
-      "owner": "James-HoneyBadger",
-      "name": "TesseraGrid",
-      "url": "https://github.com/James-HoneyBadger/TesseraGrid",
-      "description": "A fast, native cellular automata laboratory built with Rust and egui. Explore 11 automaton modes, interactive visualization, scientific analysis, and reproducible experiments through a unified GUI and headless CLI. MIT licensed.",
-      "language": "Rust",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T04:38:34Z",
       "archived": false
     }
   ]
