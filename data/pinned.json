@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-07T18:29:13.794Z",
+  "generatedAt": "2026-12-07T21:49:21.580Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
@@ -11,39 +11,6 @@
       "stars": 25,
       "forks": 1,
       "pushedAt": "2026-12-06T04:28:02Z",
-      "archived": false
-    },
-    {
-      "owner": "James-HoneyBadger",
-      "name": "Pico_OS",
-      "url": "https://github.com/James-HoneyBadger/Pico_OS",
-      "description": "Pico/OS by Honey Badger Universe LLC — open-source Clockwork PicoCalc environment with RASH, BITE apps, BASIC, Tiny C, Forth, microSD, 16-color Paint and Pico 2 W Wi-Fi.",
-      "language": "C",
-      "stars": 6,
-      "forks": 1,
-      "pushedAt": "2026-12-07T03:14:15Z",
-      "archived": false
-    },
-    {
-      "owner": "James-HoneyBadger",
-      "name": "Mellivora_OS",
-      "url": "https://github.com/James-HoneyBadger/Mellivora_OS",
-      "description": "Mellivora OS is a from-scratch hobby OS that boots on real x86 hardware or in QEMU. It includes a custom HBFS v3 filesystem with permissions and xattr, ring 3 user-mode execution, a DOS-inspired interactive shell with POSIX features,",
-      "language": "Assembly",
-      "stars": 3,
-      "forks": 0,
-      "pushedAt": "2026-12-07T06:03:07Z",
-      "archived": false
-    },
-    {
-      "owner": "James-HoneyBadger",
-      "name": "Gizmo_OS",
-      "url": "https://github.com/James-HoneyBadger/Gizmo_OS",
-      "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first Honey Badger Universe LLC project.",
-      "language": "C",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T17:20:51Z",
       "archived": false
     }
   ]
