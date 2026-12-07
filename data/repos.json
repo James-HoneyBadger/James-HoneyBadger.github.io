@@ -1,7 +1,42 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-07T21:49:22.188Z",
+  "generatedAt": "2026-12-07T21:51:54.940Z",
   "repos": [
+    {
+      "name": "HB_IowaSmallClaimsGuide",
+      "url": "https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide",
+      "description": "Independent open educational resources for understanding Iowa small claims court. Educational material only; not legal advice.",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-07T21:51:37Z",
+      "createdAt": "2026-11-26T02:57:16Z",
+      "archived": false,
+      "topics": [
+        "iowa",
+        "legal-literacy",
+        "open-educational-resources"
+      ],
+      "license": "NOASSERTION",
+      "homepage": ""
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Personal GitHub project directory of a retired applications developer",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-07T21:49:32Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
     {
       "name": "GulfOfMexico",
       "url": "https://github.com/James-HoneyBadger/GulfOfMexico",
@@ -28,23 +63,6 @@
       ],
       "license": "MIT",
       "homepage": "https://github.com/James-HoneyBadger/GulfOfMexico/blob/main/docs/LANGUAGE_REFERENCE.md"
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Personal GitHub project directory of a retired applications developer",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T18:29:16Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "",
-      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "James-HoneyBadger",
@@ -75,20 +93,6 @@
       "archived": false,
       "topics": [],
       "license": "GPL-3.0",
-      "homepage": ""
-    },
-    {
-      "name": "HB_NetBSD_SuperH",
-      "url": "https://github.com/James-HoneyBadger/HB_NetBSD_SuperH",
-      "description": "",
-      "language": "Shell",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T05:51:12Z",
-      "createdAt": "2026-12-06T21:19:01Z",
-      "archived": false,
-      "topics": [],
-      "license": "",
       "homepage": ""
     },
     {
@@ -125,38 +129,6 @@
       ],
       "license": "MIT",
       "homepage": "https://github.com/James-HoneyBadger/TimeWarpClassic/releases/latest"
-    },
-    {
-      "name": "HB_Sidi_FPGA",
-      "url": "https://github.com/James-HoneyBadger/HB_Sidi_FPGA",
-      "description": "",
-      "language": "",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T18:44:01Z",
-      "createdAt": "2026-12-06T18:43:23Z",
-      "archived": false,
-      "topics": [],
-      "license": "",
-      "homepage": ""
-    },
-    {
-      "name": "HB_IowaSmallClaimsGuide",
-      "url": "https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide",
-      "description": "Independent open educational resources for understanding Iowa small claims court. Educational material only; not legal advice.",
-      "language": "",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T05:00:28Z",
-      "createdAt": "2026-11-26T02:57:16Z",
-      "archived": false,
-      "topics": [
-        "iowa",
-        "legal-literacy",
-        "open-educational-resources"
-      ],
-      "license": "NOASSERTION",
-      "homepage": ""
     },
     {
       "name": "Time_Warp_Studio",
@@ -215,29 +187,6 @@
       ],
       "license": "LGPL-3.0",
       "homepage": ""
-    },
-    {
-      "name": "PebblePal",
-      "url": "https://github.com/James-HoneyBadger/PebblePal",
-      "description": "🪨 Virtual pet stone companion — feed, play, customize & level up your rock! Desktop (Electron) + iOS/Android (Capacitor). Vanilla HTML/CSS/JS.",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T03:27:44Z",
-      "createdAt": "2026-03-06T22:06:25Z",
-      "archived": false,
-      "topics": [
-        "capacitor",
-        "cross-platform",
-        "electron",
-        "game",
-        "html-css-js",
-        "javascript",
-        "pet-rock",
-        "virtual-pet"
-      ],
-      "license": "MIT",
-      "homepage": "https://github.com/James-HoneyBadger/PebblePal"
     },
     {
       "name": "LakeOntario",
