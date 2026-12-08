@@ -37,8 +37,9 @@ function render(repos) {
   grid.setAttribute('aria-busy', 'false');
 
   if (!pinned.length) {
-    status.classList.add('error');
-    status.textContent = `No pinned repositories owned by @${OWNER} were found in the snapshot.`;
+    status.classList.remove('error');
+    status.innerHTML =
+      'No personal repositories are currently pinned. <a href="repos.html">Browse personal repositories</a> or visit <a href="https://github.com/HoneyBadgerUniverseLLC">Honey Badger Universe LLC</a> for the separate portfolio.';
     grid.innerHTML = '';
     return;
   }
