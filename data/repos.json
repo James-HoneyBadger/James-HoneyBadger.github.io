@@ -1,7 +1,24 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-08T18:32:22.620Z",
+  "generatedAt": "2026-12-08T18:32:49.114Z",
   "repos": [
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Personal GitHub project directory of a retired applications developer",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-08T18:32:37Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
     {
       "name": "TesseraGrid_TempleOS",
       "url": "https://github.com/James-HoneyBadger/TesseraGrid_TempleOS",
@@ -133,23 +150,6 @@
       ],
       "license": "MIT",
       "homepage": "https://github.com/James-HoneyBadger/TimeWarpClassic/releases/latest"
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Personal GitHub project directory of a retired applications developer",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-08T04:45:14Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "",
-      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "GulfOfMexico",
