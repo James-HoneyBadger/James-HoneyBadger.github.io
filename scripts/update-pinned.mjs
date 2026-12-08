@@ -25,6 +25,8 @@ const query = `
             owner { login }
             primaryLanguage { name }
             isArchived
+            isPrivate
+            isFork
           }
         }
       }
@@ -61,10 +63,14 @@ async function ghGraphql(body) {
 }
 
 const result = await ghGraphql({ query, variables: { login: OWNER } });
-const nodes = result?.data?.user?.pinnedItems?.nodes || [];
+const nodes = result?.data?.user?.pinnedItems?.nodes;
+if (!Array.isArray(nodes) || nodes.length === 0 || nodes.some((r) => !r?.owner?.login)) {
+  console.error('Missing or empty profile pin response; preserving the existing snapshot.');
+  process.exit(1);
+}
 
 const pinned = nodes
-  .filter(Boolean)
+  .filter((r) => !r.isPrivate && !r.isFork)
   .map((r) => ({
     owner: r.owner?.login || OWNER,
     name: r.name,
@@ -76,16 +82,14 @@ const pinned = nodes
     pushedAt: r.pushedAt || null,
     archived: Boolean(r.isArchived),
   }))
-  // enforce: ONLY repos owned by the account
+  // Only public, non-fork repositories owned by the personal account.
   .filter((r) => r.owner.toLowerCase() === OWNER.toLowerCase())
   // enforce: pinned, owned, sorted by stars desc
   .sort((a, b) => b.stars - a.stars);
 
-// An empty result almost always means the token lost access or the profile
-// changed shape; writing it would blank the highlights page.
+// A nonempty profile response with no eligible personal pins is valid.
 if (pinned.length === 0) {
-  console.error(`Refusing to write ${OUT_PATH}: no pinned repositories returned for @${OWNER}.`);
-  process.exit(1);
+  console.log('No eligible personal pins; writing an empty highlights snapshot.');
 }
 
 // A run that finds nothing new must not rewrite the file: refreshing

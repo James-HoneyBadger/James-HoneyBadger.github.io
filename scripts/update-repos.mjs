@@ -66,7 +66,7 @@ const raw = await fetchAllRepos();
 
 const repos = raw
   .filter((r) => (r.owner?.login || '').toLowerCase() === OWNER.toLowerCase())
-  .filter((r) => !r.fork)
+  .filter((r) => !r.fork && !r.private)
   .map((r) => ({
     name: r.name,
     url: r.html_url,

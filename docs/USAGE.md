@@ -23,9 +23,11 @@ scripts/                 data generators and the validator
 regenerates both JSON files and commits them only when something changed — a quiet run produces no
 commit and no Pages rebuild, because `generatedAt` is not refreshed on its own.
 
-Both generators refuse to write an empty list: an empty result almost always means the API or the
-account changed shape, and shipping `[]` would blank the site. `npm run check` enforces the same
-floor on the committed files.
+The directory generator refuses an empty repository list. The pinned generator preserves the
+existing snapshot if the raw profile pin response is missing or empty. A nonempty profile response
+with zero eligible personal pins is valid (for example, after moving projects to the LLC).
+Only public, personal-owned, non-fork repositories are included. The highlights page displays a
+normal empty state with links to the personal directory and separate LLC portfolio.
 
 The GitHub GraphQL API needs an authenticated caller. The workflow uses the `PINNED_REPOS_TOKEN`
 secret when present and otherwise falls back to the repo-scoped `GITHUB_TOKEN`, which does read

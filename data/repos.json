@@ -1,68 +1,27 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-07T21:51:54.940Z",
+  "generatedAt": "2026-12-08T18:32:22.620Z",
   "repos": [
     {
-      "name": "HB_IowaSmallClaimsGuide",
-      "url": "https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide",
-      "description": "Independent open educational resources for understanding Iowa small claims court. Educational material only; not legal advice.",
-      "language": "",
+      "name": "TesseraGrid_TempleOS",
+      "url": "https://github.com/James-HoneyBadger/TesseraGrid_TempleOS",
+      "description": "Native HolyC cellular automata laboratory for TempleOS",
+      "language": "HolyC",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-07T21:51:37Z",
-      "createdAt": "2026-11-26T02:57:16Z",
+      "pushedAt": "2026-12-08T16:42:55Z",
+      "createdAt": "2026-12-08T15:56:23Z",
       "archived": false,
       "topics": [
-        "iowa",
-        "legal-literacy",
-        "open-educational-resources"
-      ],
-      "license": "NOASSERTION",
-      "homepage": ""
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Personal GitHub project directory of a retired applications developer",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-07T21:49:32Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "",
-      "homepage": "https://james-honeybadger.github.io/"
-    },
-    {
-      "name": "GulfOfMexico",
-      "url": "https://github.com/James-HoneyBadger/GulfOfMexico",
-      "description": "Esoteric programming language interpreter — -1-based indexing, three-valued booleans, tiered & tilde equality, temporal lifetimes, compound assignment, emoji identifiers, negative hoisting, and a 5-theme GUI IDE. 170 tests, 26 demos. Based on Lu Wilson's (TodePond) DreamBerd spec.",
-      "language": "Python",
-      "stars": 5,
-      "forks": 0,
-      "pushedAt": "2026-12-07T18:31:01Z",
-      "createdAt": "2025-11-16T20:56:56Z",
-      "archived": false,
-      "topics": [
-        "compiler",
-        "dreamberd",
-        "dsl",
-        "esoteric-language",
-        "gui",
-        "ide",
-        "interpreter",
-        "language-design",
-        "programming-language",
-        "pyside6",
-        "python",
-        "todepond"
+        "cellular-automata",
+        "holyc",
+        "retrocomputing",
+        "scientific-computing",
+        "templeos",
+        "tessera-grid"
       ],
       "license": "MIT",
-      "homepage": "https://github.com/James-HoneyBadger/GulfOfMexico/blob/main/docs/LANGUAGE_REFERENCE.md"
+      "homepage": ""
     },
     {
       "name": "James-HoneyBadger",
@@ -71,7 +30,7 @@
       "language": "",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-07T18:06:29Z",
+      "pushedAt": "2026-12-08T15:22:18Z",
       "createdAt": "2026-11-28T17:51:58Z",
       "archived": false,
       "topics": [
@@ -82,17 +41,62 @@
       "homepage": "https://james-honeybadger.github.io/"
     },
     {
-      "name": "TesseraGrid_GizmoOS",
-      "url": "https://github.com/James-HoneyBadger/TesseraGrid_GizmoOS",
-      "description": "Native Conway Life for GizmoOS on RP6502",
-      "language": "Assembly",
+      "name": "HB_Windows_2000",
+      "url": "https://github.com/James-HoneyBadger/HB_Windows_2000",
+      "description": "",
+      "language": "C++",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-07T17:16:47Z",
-      "createdAt": "2026-12-05T23:24:59Z",
+      "pushedAt": "2026-12-08T14:56:41Z",
+      "createdAt": "2026-12-08T13:59:25Z",
       "archived": false,
       "topics": [],
-      "license": "GPL-3.0",
+      "license": "",
+      "homepage": ""
+    },
+    {
+      "name": "Time_Warp_2000",
+      "url": "https://github.com/James-HoneyBadger/Time_Warp_2000",
+      "description": "",
+      "language": "C++",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-08T13:37:38Z",
+      "createdAt": "2026-12-08T13:29:29Z",
+      "archived": false,
+      "topics": [],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "Pocket_OS",
+      "url": "https://github.com/James-HoneyBadger/Pocket_OS",
+      "description": "",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-08T13:31:56Z",
+      "createdAt": "2026-12-08T13:31:54Z",
+      "archived": false,
+      "topics": [],
+      "license": "",
+      "homepage": ""
+    },
+    {
+      "name": "LakeOntario",
+      "url": "https://github.com/James-HoneyBadger/LakeOntario",
+      "description": "Lake Ontario BASIC is a whimsical, and satirical programming language built in the spirit of classic BASIC — infused with politeness, progressive values, and a fearless Honey Badger attitude that takes zero shit from MAGA spin, GOP propaganda, or oligarch intimidation.  In Lake Ontario, alternative facts don't compile, universal healthcare protects",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-08T04:45:16Z",
+      "createdAt": "2026-08-28T02:34:46Z",
+      "archived": false,
+      "topics": [
+        "basic",
+        "programming-language"
+      ],
+      "license": "MIT",
       "homepage": ""
     },
     {
@@ -102,7 +106,7 @@
       "language": "Python",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-06T21:36:18Z",
+      "pushedAt": "2026-12-08T04:45:15Z",
       "createdAt": "2025-12-07T02:53:21Z",
       "archived": false,
       "topics": [
@@ -131,37 +135,66 @@
       "homepage": "https://github.com/James-HoneyBadger/TimeWarpClassic/releases/latest"
     },
     {
-      "name": "Time_Warp_Studio",
-      "url": "https://github.com/James-HoneyBadger/Time_Warp_Studio",
-      "description": "A modern development studio for ten classic programming languages, with native interpreters, debugger, turtle graphics, lessons and hands-on computing education.",
-      "language": "C++",
-      "stars": 25,
-      "forks": 1,
-      "pushedAt": "2026-12-06T04:28:02Z",
-      "createdAt": "2025-10-09T01:06:28Z",
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Personal GitHub project directory of a retired applications developer",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-08T04:45:14Z",
+      "createdAt": "2025-12-12T14:54:30Z",
       "archived": false,
       "topics": [
-        "apl",
-        "basic",
-        "comal",
-        "computer-history",
-        "debugger",
-        "focal",
-        "forth",
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
+    {
+      "name": "GulfOfMexico",
+      "url": "https://github.com/James-HoneyBadger/GulfOfMexico",
+      "description": "Esoteric programming language interpreter — -1-based indexing, three-valued booleans, tiered & tilde equality, temporal lifetimes, compound assignment, emoji identifiers, negative hoisting, and a 5-theme GUI IDE. 170 tests, 26 demos. Based on Lu Wilson's (TodePond) DreamBerd spec.",
+      "language": "Python",
+      "stars": 5,
+      "forks": 0,
+      "pushedAt": "2026-12-08T04:45:14Z",
+      "createdAt": "2025-11-16T20:56:56Z",
+      "archived": false,
+      "topics": [
+        "compiler",
+        "dreamberd",
+        "dsl",
+        "esoteric-language",
+        "gui",
         "ide",
         "interpreter",
-        "logo",
-        "pilot",
-        "programming-languages",
-        "retro-computing",
-        "retrocomputing",
-        "rexx",
-        "scheme",
-        "smalltalk",
-        "turtle-graphics"
+        "language-design",
+        "programming-language",
+        "pyside6",
+        "python",
+        "todepond"
       ],
-      "license": "AGPL-3.0",
-      "homepage": "https://james-honeybadger.github.io/Time_Warp_Studio/"
+      "license": "MIT",
+      "homepage": "https://github.com/James-HoneyBadger/GulfOfMexico/blob/main/docs/LANGUAGE_REFERENCE.md"
+    },
+    {
+      "name": "HB_IowaSmallClaimsGuide",
+      "url": "https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide",
+      "description": "Independent open educational resources for understanding Iowa small claims court. Educational material only; not legal advice.",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-08T04:45:14Z",
+      "createdAt": "2026-11-26T02:57:16Z",
+      "archived": false,
+      "topics": [
+        "iowa",
+        "legal-literacy",
+        "open-educational-resources"
+      ],
+      "license": "NOASSERTION",
+      "homepage": ""
     },
     {
       "name": "HB_PDF_Studio",
@@ -187,51 +220,6 @@
       ],
       "license": "LGPL-3.0",
       "homepage": ""
-    },
-    {
-      "name": "LakeOntario",
-      "url": "https://github.com/James-HoneyBadger/LakeOntario",
-      "description": "Lake Ontario BASIC is a whimsical, and satirical programming language built in the spirit of classic BASIC — infused with politeness, progressive values, and a fearless Honey Badger attitude that takes zero shit from MAGA spin, GOP propaganda, or oligarch intimidation.  In Lake Ontario, alternative facts don't compile, universal healthcare protects",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T03:27:42Z",
-      "createdAt": "2026-08-28T02:34:46Z",
-      "archived": false,
-      "topics": [
-        "basic",
-        "programming-language"
-      ],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "LashonStudio",
-      "url": "https://github.com/James-HoneyBadger/LashonStudio",
-      "description": "Lashon is a full-stack programming language construction framework. Define a PEG grammar — either in text notation or via a fluent Python API — and immediately get a working parser, an abstract syntax tree, and code generators targeting Python, C, WebAssembly, and LLVM IR. ",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T03:27:37Z",
-      "createdAt": "2025-12-03T22:04:35Z",
-      "archived": false,
-      "topics": [
-        "ast",
-        "code-generation",
-        "compiler",
-        "language-design",
-        "llvm-ir",
-        "parser",
-        "peg-parser",
-        "programming-language",
-        "programming-languages",
-        "python",
-        "repl",
-        "transpiler",
-        "webassembly"
-      ],
-      "license": "MIT",
-      "homepage": "https://james-honeybadger.github.io/LashonStudio/"
     }
   ]
 }

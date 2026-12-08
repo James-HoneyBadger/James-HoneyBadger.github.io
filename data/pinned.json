@@ -1,17 +1,5 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-07T21:49:21.580Z",
-  "pinned": [
-    {
-      "owner": "James-HoneyBadger",
-      "name": "Time_Warp_Studio",
-      "url": "https://github.com/James-HoneyBadger/Time_Warp_Studio",
-      "description": "A modern development studio for ten classic programming languages, with native interpreters, debugger, turtle graphics, lessons and hands-on computing education.",
-      "language": "C++",
-      "stars": 25,
-      "forks": 1,
-      "pushedAt": "2026-12-06T04:28:02Z",
-      "archived": false
-    }
-  ]
+  "generatedAt": "2026-12-08T18:32:21.947Z",
+  "pinned": []
 }

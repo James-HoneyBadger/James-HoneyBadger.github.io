@@ -224,7 +224,7 @@ function checkData(file, collection, fields, { minimum = 1 } = {}) {
   if (!isIso(data.generatedAt)) fail(file, '"generatedAt" must be an ISO UTC timestamp');
   if (!Array.isArray(data[collection])) return fail(file, `missing "${collection}" array`);
 
-  // An empty list renders as a blank panel, so treat it as a build failure.
+  // The personal directory must be nonempty; zero eligible pins is valid.
   if (data[collection].length < minimum) {
     fail(
       file,
@@ -300,17 +300,22 @@ const jsFiles = [
 ];
 for (const file of jsFiles) checkJs(file);
 
-checkData('data/pinned.json', 'pinned', {
-  owner: 'string',
-  name: 'string',
-  url: 'string',
-  description: 'string',
-  language: 'string',
-  stars: 'number',
-  forks: 'number',
-  pushedAt: 'string|null',
-  archived: 'boolean',
-});
+checkData(
+  'data/pinned.json',
+  'pinned',
+  {
+    owner: 'string',
+    name: 'string',
+    url: 'string',
+    description: 'string',
+    language: 'string',
+    stars: 'number',
+    forks: 'number',
+    pushedAt: 'string|null',
+    archived: 'boolean',
+  },
+  { minimum: 0 },
+);
 
 checkData('data/repos.json', 'repos', {
   name: 'string',
