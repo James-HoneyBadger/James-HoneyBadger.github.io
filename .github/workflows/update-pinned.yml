@@ -2,7 +2,7 @@ name: Refresh site data
 
 on:
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '23 6 * * *'
   workflow_dispatch:
 
 permissions:
