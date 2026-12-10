@@ -1,7 +1,24 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-09T06:42:21.598Z",
+  "generatedAt": "2026-12-10T06:43:10.481Z",
   "repos": [
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Personal GitHub project directory of a retired applications developer",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-09T06:42:23Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
     {
       "name": "James-HoneyBadger",
       "url": "https://github.com/James-HoneyBadger/James-HoneyBadger",
@@ -14,23 +31,6 @@
       "archived": false,
       "topics": [
         "open-source",
-        "portfolio"
-      ],
-      "license": "",
-      "homepage": "https://james-honeybadger.github.io/"
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Personal GitHub project directory of a retired applications developer",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-09T01:58:28Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
         "portfolio"
       ],
       "license": "",
