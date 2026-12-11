@@ -1,7 +1,24 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-10T15:34:12.410Z",
+  "generatedAt": "2026-12-11T06:43:17.167Z",
   "repos": [
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Personal GitHub project directory of a retired applications developer",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-10T18:40:11Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
     {
       "name": "LakeOntario",
       "url": "https://github.com/James-HoneyBadger/LakeOntario",
@@ -18,23 +35,6 @@
       ],
       "license": "MIT",
       "homepage": ""
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Personal GitHub project directory of a retired applications developer",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-10T06:43:13Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "",
-      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "James-HoneyBadger",
