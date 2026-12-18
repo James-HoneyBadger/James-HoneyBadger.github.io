@@ -1,49 +1,7 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-18T06:32:27.869Z",
+  "generatedAt": "2026-12-18T14:49:30.994Z",
   "repos": [
-    {
-      "name": "Operation_Honey_Bee",
-      "url": "https://github.com/James-HoneyBadger/Operation_Honey_Bee",
-      "description": "Experimental, non-commercial hobby project modernizing 32-bit Windows 2000 through customizations built on existing unofficial patches and service packs.",
-      "language": "C",
-      "stars": 3,
-      "forks": 0,
-      "pushedAt": "2026-12-18T02:05:05Z",
-      "createdAt": "2026-12-12T20:31:16Z",
-      "archived": false,
-      "topics": [],
-      "license": "",
-      "homepage": ""
-    },
-    {
-      "name": "Pebble_Pal_iPhone",
-      "url": "https://github.com/James-HoneyBadger/Pebble_Pal_iPhone",
-      "description": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-17T22:56:55Z",
-      "createdAt": "2026-12-15T12:48:56Z",
-      "archived": false,
-      "topics": [],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "Tessera_Grid_Apple",
-      "url": "https://github.com/James-HoneyBadger/Tessera_Grid_Apple",
-      "description": "",
-      "language": "Rust",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-17T20:29:34Z",
-      "createdAt": "2026-12-14T04:14:57Z",
-      "archived": false,
-      "topics": [],
-      "license": "MIT",
-      "homepage": ""
-    },
     {
       "name": "James-HoneyBadger.github.io",
       "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
@@ -51,14 +9,14 @@
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-17T06:32:47Z",
+      "pushedAt": "2026-12-18T14:48:57Z",
       "createdAt": "2025-12-12T14:54:30Z",
       "archived": false,
       "topics": [
         "github-pages",
         "portfolio"
       ],
-      "license": "",
+      "license": "MIT",
       "homepage": "https://james-honeybadger.github.io/"
     },
     {
@@ -68,48 +26,128 @@
       "language": "",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-16T17:19:33Z",
+      "pushedAt": "2026-12-18T14:43:09Z",
       "createdAt": "2026-11-28T17:51:58Z",
       "archived": false,
       "topics": [
         "open-source",
         "portfolio"
       ],
-      "license": "",
+      "license": "CC-BY-4.0",
       "homepage": "https://james-honeybadger.github.io/"
+    },
+    {
+      "name": "Tessera_Bloom",
+      "url": "https://github.com/James-HoneyBadger/Tessera_Bloom",
+      "description": "Tessera Bloom — a pocket garden of living cellular patterns for iPhone, iPad and Apple Watch.",
+      "language": "Swift",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-18T14:43:03Z",
+      "createdAt": "2026-12-18T13:17:52Z",
+      "archived": false,
+      "topics": [
+        "cellular-automata",
+        "ios",
+        "swiftui",
+        "watchos"
+      ],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "Operation_Honey_Bee",
+      "url": "https://github.com/James-HoneyBadger/Operation_Honey_Bee",
+      "description": "Experimental, non-commercial hobby project modernizing 32-bit Windows 2000 through customizations built on existing unofficial patches and service packs.",
+      "language": "C",
+      "stars": 3,
+      "forks": 0,
+      "pushedAt": "2026-12-18T14:20:28Z",
+      "createdAt": "2026-12-12T20:31:16Z",
+      "archived": false,
+      "topics": [
+        "retrocomputing",
+        "windows-2000"
+      ],
+      "license": "CC-BY-4.0",
+      "homepage": ""
+    },
+    {
+      "name": "AI_Buddy",
+      "url": "https://github.com/James-HoneyBadger/AI_Buddy",
+      "description": "An experimental animated desktop companion with notes, tasks, timers and optional AI conversation.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-18T13:50:47Z",
+      "createdAt": "2026-12-11T15:51:19Z",
+      "archived": false,
+      "topics": [
+        "desktop-app",
+        "virtual-companion"
+      ],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "Pebble_Pal_iPhone",
+      "url": "https://github.com/James-HoneyBadger/Pebble_Pal_iPhone",
+      "description": "Pebble Pal — a native SwiftUI virtual pet rock for iPhone.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-17T22:56:55Z",
+      "createdAt": "2026-12-15T12:48:56Z",
+      "archived": false,
+      "topics": [
+        "ios",
+        "swiftui",
+        "virtual-pet"
+      ],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "Tessera_Grid_Apple",
+      "url": "https://github.com/James-HoneyBadger/Tessera_Grid_Apple",
+      "description": "TesseraGrid Lab — cellular automata experiments for Apple platforms.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-17T20:29:34Z",
+      "createdAt": "2026-12-14T04:14:57Z",
+      "archived": false,
+      "topics": [
+        "cellular-automata",
+        "ios",
+        "swiftui",
+        "tesseragrid"
+      ],
+      "license": "MIT",
+      "homepage": ""
     },
     {
       "name": "HB_PILOT",
       "url": "https://github.com/James-HoneyBadger/HB_PILOT",
-      "description": "",
+      "description": "Personal macOS edition of HB PILOT, continuing the 1981 FREDDIE PILOT interpreter.",
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-16T16:46:32Z",
       "createdAt": "2026-12-14T13:42:23Z",
       "archived": false,
-      "topics": [],
+      "topics": [
+        "pilot",
+        "programming-language",
+        "retrocomputing"
+      ],
       "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "AI_Buddy",
-      "url": "https://github.com/James-HoneyBadger/AI_Buddy",
-      "description": "",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-11T15:52:52Z",
-      "createdAt": "2026-12-11T15:51:19Z",
-      "archived": false,
-      "topics": [],
-      "license": "",
       "homepage": ""
     },
     {
       "name": "LakeOntario",
       "url": "https://github.com/James-HoneyBadger/LakeOntario",
-      "description": "Lake Ontario BASIC is a whimsical, and satirical programming language built in the spirit of classic BASIC — infused with politeness, progressive values, and a fearless Honey Badger attitude that takes zero shit from MAGA spin, GOP propaganda, or oligarch intimidation.  In Lake Ontario, alternative facts don't compile, universal healthcare protects",
+      "description": "A satirical BASIC-inspired programming language with a Canadian twist, interpreter and graphical IDE.",
       "language": "Python",
       "stars": 0,
       "forks": 0,
@@ -126,7 +164,7 @@
     {
       "name": "GulfOfMexico",
       "url": "https://github.com/James-HoneyBadger/GulfOfMexico",
-      "description": "Esoteric programming language interpreter — -1-based indexing, three-valued booleans, tiered & tilde equality, temporal lifetimes, compound assignment, emoji identifiers, negative hoisting, and a 5-theme GUI IDE. 170 tests, 26 demos. Based on Lu Wilson's (TodePond) DreamBerd spec.",
+      "description": "An esoteric programming language and graphical IDE inspired by Lu Wilson's DreamBerd.",
       "language": "Python",
       "stars": 5,
       "forks": 0,
