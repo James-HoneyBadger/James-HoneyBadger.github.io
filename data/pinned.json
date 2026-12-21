@@ -15,9 +15,9 @@
     },
     {
       "owner": "James-HoneyBadger",
-      "name": "Operation_Honey_Bee",
-      "url": "https://github.com/James-HoneyBadger/Operation_Honey_Bee",
-      "description": "Experimental, non-commercial hobby project modernizing 32-bit Windows 2000 through customizations built on existing unofficial patches and service packs.",
+      "name": "Project_Brassyn",
+      "url": "https://github.com/James-HoneyBadger/Project_Brassyn",
+      "description": "Project Brassyn (formerly Operation Honey Bee): independent experimental 32-bit Windows 2000 compatibility and modernization research.",
       "language": "C",
       "stars": 3,
       "forks": 0,
