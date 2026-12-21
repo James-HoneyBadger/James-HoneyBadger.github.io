@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-20T06:32:01.988Z",
+  "generatedAt": "2026-12-21T06:41:49.402Z",
   "repos": [
     {
       "name": "Project_Brassyn",
@@ -9,7 +9,7 @@
       "language": "C",
       "stars": 3,
       "forks": 0,
-      "pushedAt": "2026-12-19T20:58:49Z",
+      "pushedAt": "2026-12-21T00:26:25Z",
       "createdAt": "2026-12-12T20:31:16Z",
       "archived": false,
       "topics": [
@@ -17,6 +17,42 @@
         "windows-2000"
       ],
       "license": "CC-BY-4.0",
+      "homepage": ""
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Personal GitHub project directory of a retired applications developer",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-21T00:25:40Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "MIT",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
+    {
+      "name": "Tessera_Grid_Apple",
+      "url": "https://github.com/James-HoneyBadger/Tessera_Grid_Apple",
+      "description": "TesseraGrid Lab — cellular automata experiments for Apple platforms.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-20T14:38:34Z",
+      "createdAt": "2026-12-14T04:14:57Z",
+      "archived": false,
+      "topics": [
+        "cellular-automata",
+        "ios",
+        "swiftui",
+        "tesseragrid"
+      ],
+      "license": "MIT",
       "homepage": ""
     },
     {
@@ -71,25 +107,6 @@
       "homepage": ""
     },
     {
-      "name": "Tessera_Grid_Apple",
-      "url": "https://github.com/James-HoneyBadger/Tessera_Grid_Apple",
-      "description": "TesseraGrid Lab — cellular automata experiments for Apple platforms.",
-      "language": "Rust",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-19T18:04:12Z",
-      "createdAt": "2026-12-14T04:14:57Z",
-      "archived": false,
-      "topics": [
-        "cellular-automata",
-        "ios",
-        "swiftui",
-        "tesseragrid"
-      ],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
       "name": "HB_PILOT",
       "url": "https://github.com/James-HoneyBadger/HB_PILOT",
       "description": "Personal macOS edition of HB PILOT, continuing the 1981 FREDDIE PILOT interpreter.",
@@ -106,23 +123,6 @@
       ],
       "license": "MIT",
       "homepage": ""
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Personal GitHub project directory of a retired applications developer",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-19T06:30:30Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "MIT",
-      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "James-HoneyBadger",
@@ -180,7 +180,7 @@
       "url": "https://github.com/James-HoneyBadger/GulfOfMexico",
       "description": "An esoteric programming language and graphical IDE inspired by Lu Wilson's DreamBerd.",
       "language": "Python",
-      "stars": 5,
+      "stars": 6,
       "forks": 0,
       "pushedAt": "2026-12-08T04:45:14Z",
       "createdAt": "2025-11-16T20:56:56Z",
@@ -218,31 +218,6 @@
         "open-educational-resources"
       ],
       "license": "NOASSERTION",
-      "homepage": ""
-    },
-    {
-      "name": "HB_PDF_Studio",
-      "url": "https://github.com/James-HoneyBadger/HB_PDF_Studio",
-      "description": "HB PDF Studio — open-source PDF and drawing workstation for Linux ARM64. Markup, scale measurements, revision comparison, CAD import and MCP.",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-06T03:29:09Z",
-      "createdAt": "2026-11-15T11:35:44Z",
-      "archived": true,
-      "topics": [
-        "aarch64",
-        "arm64",
-        "cad",
-        "document-editor",
-        "linux",
-        "mcp",
-        "pdf",
-        "pdf-editor",
-        "rust",
-        "tauri"
-      ],
-      "license": "LGPL-3.0",
       "homepage": ""
     }
   ]
