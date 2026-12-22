@@ -1,13 +1,47 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-21T06:41:49.402Z",
+  "generatedAt": "2026-12-22T06:33:36.672Z",
   "repos": [
+    {
+      "name": "James-HoneyBadger",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger",
+      "description": "James — personal GitHub profile Retired client/server applications developer, still coding for the enjoyment of it. My personal interests include hobby operating systems, retro computing, classic programming languages and software preservation.",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-22T03:08:15Z",
+      "createdAt": "2026-11-28T17:51:58Z",
+      "archived": false,
+      "topics": [
+        "open-source",
+        "portfolio"
+      ],
+      "license": "CC-BY-4.0",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Personal GitHub project directory of a retired applications developer",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-21T06:41:51Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "MIT",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
     {
       "name": "Project_Brassyn",
       "url": "https://github.com/James-HoneyBadger/Project_Brassyn",
       "description": "Project Brassyn (formerly Operation Honey Bee): independent experimental 32-bit Windows 2000 compatibility and modernization research.",
       "language": "C",
-      "stars": 3,
+      "stars": 2,
       "forks": 0,
       "pushedAt": "2026-12-21T00:26:25Z",
       "createdAt": "2026-12-12T20:31:16Z",
@@ -18,23 +52,6 @@
       ],
       "license": "CC-BY-4.0",
       "homepage": ""
-    },
-    {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Personal GitHub project directory of a retired applications developer",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-21T00:25:40Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "MIT",
-      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "Tessera_Grid_Apple",
@@ -123,23 +140,6 @@
       ],
       "license": "MIT",
       "homepage": ""
-    },
-    {
-      "name": "James-HoneyBadger",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger",
-      "description": "James — personal GitHub profile Retired client/server applications developer, still coding for the enjoyment of it. My personal interests include hobby operating systems, retro computing, classic programming languages and software preservation.",
-      "language": "",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-18T14:43:09Z",
-      "createdAt": "2026-11-28T17:51:58Z",
-      "archived": false,
-      "topics": [
-        "open-source",
-        "portfolio"
-      ],
-      "license": "CC-BY-4.0",
-      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "AI_Buddy",
