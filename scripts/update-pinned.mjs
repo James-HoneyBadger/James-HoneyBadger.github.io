@@ -82,10 +82,8 @@ const pinned = nodes
     pushedAt: r.pushedAt || null,
     archived: Boolean(r.isArchived),
   }))
-  // Only public, non-fork repositories owned by the personal account.
-  .filter((r) => r.owner.toLowerCase() === OWNER.toLowerCase())
-  // enforce: pinned, owned, sorted by stars desc
-  .sort((a, b) => b.stars - a.stars);
+  // Keep the order set on the GitHub profile; only include owned public non-forks.
+  .filter((r) => r.owner.toLowerCase() === OWNER.toLowerCase());
 
 // A nonempty profile response with no eligible personal pins is valid.
 if (pinned.length === 0) {

@@ -26,7 +26,8 @@ commit and no Pages rebuild, because `generatedAt` is not refreshed on its own.
 The directory generator refuses an empty repository list. The pinned generator preserves the
 existing snapshot if the raw profile pin response is missing or empty. A nonempty profile response
 with zero eligible personal pins is valid (for example, after moving projects to the LLC).
-Only public, personal-owned, non-fork repositories are included. The highlights page displays a
+Only public, personal-owned, non-fork repositories are included, in the order set on the GitHub
+profile (not sorted by stars). The highlights page displays a
 normal empty state with links to the personal directory and separate LLC portfolio.
 
 The GitHub GraphQL API needs an authenticated caller. The workflow uses the `PINNED_REPOS_TOKEN`

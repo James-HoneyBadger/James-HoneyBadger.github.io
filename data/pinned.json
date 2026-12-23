@@ -1,16 +1,16 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-22T06:33:36.214Z",
+  "generatedAt": "2026-12-23T05:02:52.664Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
-      "name": "GulfOfMexico",
-      "url": "https://github.com/James-HoneyBadger/GulfOfMexico",
-      "description": "An esoteric programming language and graphical IDE inspired by Lu Wilson's DreamBerd.",
-      "language": "Python",
-      "stars": 6,
+      "name": "Nimble_OS",
+      "url": "https://github.com/James-HoneyBadger/Nimble_OS",
+      "description": "Bare-metal ATmega328P operating environment with TesseraGrid Nano and MAX7219 support",
+      "language": "C",
+      "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-08T04:45:14Z",
+      "pushedAt": "2026-12-23T04:13:57Z",
       "archived": false
     },
     {
@@ -21,7 +21,7 @@
       "language": "C",
       "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-12-21T00:26:25Z",
+      "pushedAt": "2026-12-23T02:54:49Z",
       "archived": false
     },
     {

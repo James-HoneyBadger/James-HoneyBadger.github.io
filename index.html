@@ -6,7 +6,7 @@
     <title>Pinned Projects | James HoneyBadger</title>
     <meta
       name="description"
-      content="Live highlights of the pinned repositories from @James-HoneyBadger: a retro programming environment, hobby operating systems, an esoteric language interpreter and a cellular-automata simulator."
+      content="Pinned repositories from @James-HoneyBadger in GitHub profile order, featuring Nimble/OS and TesseraGrid Nano on Arduino UNO R3."
     />
     <link rel="canonical" href="https://james-honeybadger.github.io/" />
     <meta property="og:type" content="website" />
@@ -14,7 +14,7 @@
     <meta property="og:title" content="Pinned Projects | James HoneyBadger" />
     <meta
       property="og:description"
-      content="Live highlights of the pinned repositories from @James-HoneyBadger: a retro programming environment, hobby operating systems, an esoteric language interpreter and a cellular-automata simulator."
+      content="Pinned repositories from @James-HoneyBadger in GitHub profile order, featuring Nimble/OS and TesseraGrid Nano on Arduino UNO R3."
     />
     <meta property="og:url" content="https://james-honeybadger.github.io/" />
     <meta property="og:image" content="https://james-honeybadger.github.io/hb.jpg" />
@@ -64,8 +64,8 @@
             <p class="tagline">JAMES · PERSONAL PROJECTS</p>
             <h1 class="title">My personal GitHub repositories</h1>
             <p class="subtitle">
-              A live snapshot of repositories I own on GitHub, ranked by stars (highest first). No
-              forks, no other owners. For the separate LLC portfolio, see
+              My pinned personal repositories in the order shown on my GitHub profile. No forks, no
+              other owners. For the separate LLC portfolio, see
               <a href="https://honeybadgeruniverse.com/">Honey Badger Universe LLC</a>.
             </p>
 
@@ -95,6 +95,61 @@
             </picture>
           </div>
         </header>
+
+        <section class="panel" id="nimble-os">
+          <div class="panel-header">
+            <div>
+              <h2>Personal embedded projects</h2>
+              <p>Native software for small computers and real hardware.</p>
+            </div>
+          </div>
+          <div class="grid">
+            <article class="card" id="tesseragrid-nano">
+              <h3>
+                <a href="https://github.com/James-HoneyBadger/Nimble_OS"
+                  >Nimble/OS 1.0.0 — TesseraGrid Nano</a
+                >
+              </h3>
+              <p class="desc">
+                Bare-metal C firmware for the Arduino UNO R3 (ATmega328P). TesseraGrid Nano runs
+                Conway’s Game of Life on a MAX7219 8 × 8 LED matrix with 64 physical pixels and 2
+                KiB of system RAM. MIT-licensed; MAX7219 operation verified on physical hardware.
+              </p>
+              <p>
+                <a href="https://github.com/James-HoneyBadger/Nimble_OS/releases/tag/v1.0.0"
+                  >Official 1.0.0 release and firmware</a
+                >
+                ·
+                <a
+                  href="https://github.com/James-HoneyBadger/Nimble_OS/releases/download/v1.0.0/Nimble-OS-TesseraGrid-Nano-Hardware-Demo.mp4"
+                  >Stabilized hardware demo (12-second MP4)</a
+                >
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel" id="starred">
+          <div class="panel-header">
+            <div>
+              <h2>Pinned highlights</h2>
+              <p>
+                Only pinned repositories from my GitHub profile (owned by me), in my chosen profile
+                order.
+              </p>
+            </div>
+            <a class="btn secondary" href="repos.html">Browse everything</a>
+          </div>
+
+          <div class="status" id="starred-status">Loading pinned repositories…</div>
+          <div class="grid" id="starred-grid" aria-live="polite"></div>
+          <noscript>
+            <p class="notice">
+              This page builds its list in your browser. Enable JavaScript, or see the pinned
+              repositories on <a href="https://github.com/James-HoneyBadger">GitHub</a>.
+            </p>
+          </noscript>
+        </section>
 
         <section class="panel" id="apple-projects">
           <div class="panel-header">
@@ -136,55 +191,6 @@
               <p class="desc">Personal Apple edition of the classic PILOT language.</p>
             </article>
           </div>
-        </section>
-
-        <section class="panel" id="nimble-os">
-          <div class="panel-header">
-            <div>
-              <h2>Personal embedded projects</h2>
-              <p>Native software for small computers and real hardware.</p>
-            </div>
-          </div>
-          <div class="grid">
-            <article class="card" id="tesseragrid-nano">
-              <h3>
-                <a href="https://github.com/James-HoneyBadger/Nimble_OS">Nimble/OS 1.0.0 — TesseraGrid Nano</a>
-              </h3>
-              <p class="desc">
-                Bare-metal C firmware for the Arduino UNO R3 (ATmega328P).
-                TesseraGrid Nano runs Conway’s Game of Life on a MAX7219 8 × 8
-                LED matrix with 64 physical pixels and 2 KiB of system RAM.
-                MIT-licensed; MAX7219 operation verified on physical hardware.
-              </p>
-              <p>
-                <a href="https://github.com/James-HoneyBadger/Nimble_OS/releases/tag/v1.0.0">Official 1.0.0 release and firmware</a>
-                ·
-                <a href="https://github.com/James-HoneyBadger/Nimble_OS/releases/download/v1.0.0/Nimble-OS-TesseraGrid-Nano-Hardware-Demo.mp4">Stabilized hardware demo (12-second MP4)</a>
-              </p>
-            </article>
-          </div>
-        </section>
-
-        <section class="panel" id="starred">
-          <div class="panel-header">
-            <div>
-              <h2>Pinned highlights</h2>
-              <p>
-                Only pinned repositories from my GitHub profile (owned by me), ordered by stars
-                (highest first).
-              </p>
-            </div>
-            <a class="btn secondary" href="repos.html">Browse everything</a>
-          </div>
-
-          <div class="status" id="starred-status">Loading pinned repositories…</div>
-          <div class="grid" id="starred-grid" aria-live="polite"></div>
-          <noscript>
-            <p class="notice">
-              This page builds its list in your browser. Enable JavaScript, or see the pinned
-              repositories on <a href="https://github.com/James-HoneyBadger">GitHub</a>.
-            </p>
-          </noscript>
         </section>
       </main>
 

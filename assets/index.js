@@ -14,15 +14,21 @@ import {
 
 const OWNER = 'James-HoneyBadger';
 const SOURCE = 'data/pinned.json';
-const CACHE_KEY = 'pinned-highlights-v2';
+const CACHE_KEY = 'pinned-highlights-v3';
 
 const grid = document.getElementById('starred-grid');
 const status = document.getElementById('starred-status');
 
 function renderCard(repo) {
+  const name =
+    repo.name === 'Nimble_OS'
+      ? 'Nimble/OS — TesseraGrid Nano'
+      : repo.name === 'PicoOS'
+        ? 'Pico/OS'
+        : repo.name;
   return `<article class="card">
       <div class="meta">${statPills(repo)}${languageBadge(repo.language)}${archivedBadge(repo.archived)}</div>
-      <h3>${escapeHtml(repo.name === 'PicoOS' ? 'Pico/OS' : repo.name)}</h3>
+      <h3>${escapeHtml(name)}</h3>
       <p class="desc">${repo.description ? escapeHtml(repo.description) : 'No description provided yet.'}</p>
       <div class="meta"><span>Owner · ${escapeHtml(repo.owner || OWNER)}</span><span>Last push · ${timeElement(repo.pushedAt)}</span></div>
       <div class="card-actions"><a class="btn secondary" href="${safeUrl(repo.url)}" target="_blank" rel="noreferrer">Open on GitHub</a></div>
@@ -30,9 +36,9 @@ function renderCard(repo) {
 }
 
 function render(repos) {
-  const pinned = repos
-    .filter((repo) => (repo.owner || OWNER).toLowerCase() === OWNER.toLowerCase())
-    .sort((a, b) => (b.stars || 0) - (a.stars || 0));
+  const pinned = repos.filter(
+    (repo) => (repo.owner || OWNER).toLowerCase() === OWNER.toLowerCase(),
+  );
 
   grid.setAttribute('aria-busy', 'false');
 
