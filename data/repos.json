@@ -39,7 +39,7 @@
     {
       "name": "Nimble_OS",
       "url": "https://github.com/James-HoneyBadger/Nimble_OS",
-      "description": "Bare-metal ATmega328P operating environment with TesseraGrid Nano and MAX7219 support",
+      "description": "Nimble/OS 1.0.1 — bare-metal ATmega328P environment with TesseraGrid Nano; MAX7219 and hardened 1602 LCD keypad profiles hardware-qualified on UNO R3",
       "language": "C",
       "stars": 0,
       "forks": 0,
