@@ -1,24 +1,7 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-22T06:33:36.672Z",
+  "generatedAt": "2026-12-23T06:34:01.054Z",
   "repos": [
-    {
-      "name": "James-HoneyBadger",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger",
-      "description": "James — personal GitHub profile Retired client/server applications developer, still coding for the enjoyment of it. My personal interests include hobby operating systems, retro computing, classic programming languages and software preservation.",
-      "language": "",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-22T03:08:15Z",
-      "createdAt": "2026-11-28T17:51:58Z",
-      "archived": false,
-      "topics": [
-        "open-source",
-        "portfolio"
-      ],
-      "license": "CC-BY-4.0",
-      "homepage": "https://james-honeybadger.github.io/"
-    },
     {
       "name": "James-HoneyBadger.github.io",
       "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
@@ -26,7 +9,7 @@
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-21T06:41:51Z",
+      "pushedAt": "2026-12-23T05:03:14Z",
       "createdAt": "2025-12-12T14:54:30Z",
       "archived": false,
       "topics": [
@@ -37,13 +20,44 @@
       "homepage": "https://james-honeybadger.github.io/"
     },
     {
+      "name": "James-HoneyBadger",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger",
+      "description": "James — personal GitHub profile Retired client/server applications developer, still coding for the enjoyment of it. My personal interests include hobby operating systems, retro computing, classic programming languages and software preservation.",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-23T04:25:34Z",
+      "createdAt": "2026-11-28T17:51:58Z",
+      "archived": false,
+      "topics": [
+        "open-source",
+        "portfolio"
+      ],
+      "license": "CC-BY-4.0",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
+    {
+      "name": "Nimble_OS",
+      "url": "https://github.com/James-HoneyBadger/Nimble_OS",
+      "description": "Bare-metal ATmega328P operating environment with TesseraGrid Nano and MAX7219 support",
+      "language": "C",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-23T04:13:57Z",
+      "createdAt": "2026-12-23T03:33:53Z",
+      "archived": false,
+      "topics": [],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
       "name": "Project_Brassyn",
       "url": "https://github.com/James-HoneyBadger/Project_Brassyn",
       "description": "Project Brassyn (formerly Operation Honey Bee): independent experimental 32-bit Windows 2000 compatibility and modernization research.",
       "language": "C",
       "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-12-21T00:26:25Z",
+      "pushedAt": "2026-12-23T02:54:49Z",
       "createdAt": "2026-12-12T20:31:16Z",
       "archived": false,
       "topics": [
