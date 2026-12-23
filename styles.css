@@ -674,3 +674,17 @@ picture {
     font-size: 1.9rem;
   }
 }
+
+/* Responsive, user-controlled TesseraGrid Nano hardware video. */
+#tesseragrid-nano {
+  grid-column: 1 / -1;
+}
+.nano-demo {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  margin: 1rem 0;
+  border-radius: 8px;
+  background: #111;
+}
