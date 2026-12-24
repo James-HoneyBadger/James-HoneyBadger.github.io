@@ -1,23 +1,23 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-23T06:34:01.054Z",
+  "generatedAt": "2026-12-24T06:34:27.819Z",
   "repos": [
     {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Personal GitHub project directory of a retired applications developer",
-      "language": "JavaScript",
-      "stars": 0,
+      "name": "Project_Brassyn",
+      "url": "https://github.com/James-HoneyBadger/Project_Brassyn",
+      "description": "Project Brassyn (formerly Operation Honey Bee): independent experimental 32-bit Windows 2000 compatibility and modernization research.",
+      "language": "C",
+      "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-12-23T05:03:14Z",
-      "createdAt": "2025-12-12T14:54:30Z",
+      "pushedAt": "2026-12-23T20:39:29Z",
+      "createdAt": "2026-12-12T20:31:16Z",
       "archived": false,
       "topics": [
-        "github-pages",
-        "portfolio"
+        "retrocomputing",
+        "windows-2000"
       ],
-      "license": "MIT",
-      "homepage": "https://james-honeybadger.github.io/"
+      "license": "CC-BY-4.0",
+      "homepage": ""
     },
     {
       "name": "James-HoneyBadger",
@@ -26,7 +26,7 @@
       "language": "",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-23T04:25:34Z",
+      "pushedAt": "2026-12-23T12:20:40Z",
       "createdAt": "2026-11-28T17:51:58Z",
       "archived": false,
       "topics": [
@@ -43,7 +43,7 @@
       "language": "C",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-23T04:13:57Z",
+      "pushedAt": "2026-12-23T12:20:21Z",
       "createdAt": "2026-12-23T03:33:53Z",
       "archived": false,
       "topics": [],
@@ -51,21 +51,21 @@
       "homepage": ""
     },
     {
-      "name": "Project_Brassyn",
-      "url": "https://github.com/James-HoneyBadger/Project_Brassyn",
-      "description": "Project Brassyn (formerly Operation Honey Bee): independent experimental 32-bit Windows 2000 compatibility and modernization research.",
-      "language": "C",
-      "stars": 2,
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Personal GitHub project directory of a retired applications developer",
+      "language": "JavaScript",
+      "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-23T02:54:49Z",
-      "createdAt": "2026-12-12T20:31:16Z",
+      "pushedAt": "2026-12-23T12:17:41Z",
+      "createdAt": "2025-12-12T14:54:30Z",
       "archived": false,
       "topics": [
-        "retrocomputing",
-        "windows-2000"
+        "github-pages",
+        "portfolio"
       ],
-      "license": "CC-BY-4.0",
-      "homepage": ""
+      "license": "MIT",
+      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "Tessera_Grid_Apple",
@@ -151,23 +151,6 @@
         "pilot",
         "programming-language",
         "retrocomputing"
-      ],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "AI_Buddy",
-      "url": "https://github.com/James-HoneyBadger/AI_Buddy",
-      "description": "An experimental animated desktop companion with notes, tasks, timers and optional AI conversation.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-18T13:50:47Z",
-      "createdAt": "2026-12-11T15:51:19Z",
-      "archived": false,
-      "topics": [
-        "desktop-app",
-        "virtual-companion"
       ],
       "license": "MIT",
       "homepage": ""
