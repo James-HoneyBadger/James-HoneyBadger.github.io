@@ -1,7 +1,44 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-25T23:39:07.228Z",
+  "generatedAt": "2026-12-25T23:53:33.972Z",
   "repos": [
+    {
+      "name": "Nimble_OS",
+      "url": "https://github.com/James-HoneyBadger/Nimble_OS",
+      "description": "Nimble/OS 1.0.1 — bare-metal ATmega328P environment with TesseraGrid Nano; MAX7219 and hardened 1602 LCD keypad profiles hardware-qualified on UNO R3",
+      "language": "C",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-25T23:53:08Z",
+      "createdAt": "2026-12-23T03:33:53Z",
+      "archived": false,
+      "topics": [
+        "arduino",
+        "avr",
+        "cellular-automata",
+        "operating-system",
+        "retrocomputing"
+      ],
+      "license": "MIT",
+      "homepage": ""
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Personal GitHub project directory of a retired applications developer",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-25T23:52:48Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "MIT",
+      "homepage": "https://james-honeybadger.github.io/"
+    },
     {
       "name": "Vega_OS",
       "url": "https://github.com/James-HoneyBadger/Vega_OS",
@@ -76,23 +113,6 @@
       "homepage": ""
     },
     {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Personal GitHub project directory of a retired applications developer",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-25T23:01:37Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "MIT",
-      "homepage": "https://james-honeybadger.github.io/"
-    },
-    {
       "name": "Project_Brassyn",
       "url": "https://github.com/James-HoneyBadger/Project_Brassyn",
       "description": "HB Brassyn — a free, noncommercial historical computing experiment for Windows 2000 (NT 5.0): compatibility research, original utilities and an offline programming toolkit. SP7 source-only; bring your own licensed Windows media.",
@@ -129,26 +149,6 @@
       ],
       "license": "CC-BY-4.0",
       "homepage": "https://james-honeybadger.github.io/"
-    },
-    {
-      "name": "Nimble_OS",
-      "url": "https://github.com/James-HoneyBadger/Nimble_OS",
-      "description": "Nimble/OS 1.0.1 — bare-metal ATmega328P environment with TesseraGrid Nano; MAX7219 and hardened 1602 LCD keypad profiles hardware-qualified on UNO R3",
-      "language": "C",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-25T18:08:52Z",
-      "createdAt": "2026-12-23T03:33:53Z",
-      "archived": false,
-      "topics": [
-        "arduino",
-        "avr",
-        "cellular-automata",
-        "operating-system",
-        "retrocomputing"
-      ],
-      "license": "MIT",
-      "homepage": ""
     },
     {
       "name": "Tessera_Grid_Apple",
@@ -309,7 +309,7 @@
         "retrocomputing"
       ],
       "license": "GPL-3.0",
-      "homepage": "https://honeybadgeruniverse.com/"
+      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "TesseraGrid_TempleOS",
