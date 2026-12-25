@@ -147,6 +147,30 @@ function renderCard(repo) {
     </article>`;
 }
 
+const CATEGORIES = [
+  ['Retrocomputing & preservation', ['Project_Brassyn', 'Freddie_PILOT_1981', 'HB_Wayfarer', 'HB_Odyssey']],
+  ['Experimental platforms', ['Nimble_OS', 'TesseraGrid_TempleOS', 'TesseraGrid_Debian_GNU_Hurd']],
+  ['Personal Apple applications', ['Tessera_Grid_Apple', 'Tessera_Bloom', 'Pebble_Pal_iPhone', 'HB_PILOT']],
+  ['Experimental languages', ['GulfOfMexico']],
+  ['Profile & website', ['James-HoneyBadger', 'James-HoneyBadger.github.io']],
+];
+
+function renderGroups(repos) {
+  const known = new Set(CATEGORIES.flatMap(([, names]) => names));
+  const groups = CATEGORIES.map(([title, names]) => [
+    title,
+    repos.filter((repo) => names.includes(repo.name)),
+  ]);
+  groups.push(['Other projects', repos.filter((repo) => !known.has(repo.name))]);
+  return groups
+    .filter(([, members]) => members.length)
+    .map(
+      ([title, members]) =>
+        `<h2 class="category-heading">${escapeHtml(title)}</h2>${members.map(renderCard).join('')}`,
+    )
+    .join('');
+}
+
 function render() {
   const filters = currentFilters();
   const total = state.repos.length;
@@ -179,7 +203,7 @@ function render() {
   }
 
   els.empty.hidden = true;
-  els.grid.innerHTML = list.map(renderCard).join('');
+  els.grid.innerHTML = renderGroups(list);
   syncUrl(filters);
 }
 

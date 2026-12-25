@@ -688,3 +688,10 @@ picture {
   border-radius: 8px;
   background: #111;
 }
+
+/* Project family headings span the directory's responsive card grid. */
+.page-repos .category-heading {
+  grid-column: 1 / -1;
+  margin: 0.9rem 0 0.15rem;
+  font-size: 1.25rem;
+}
