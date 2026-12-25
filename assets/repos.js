@@ -148,9 +148,15 @@ function renderCard(repo) {
 }
 
 const CATEGORIES = [
-  ['Retrocomputing & preservation', ['Project_Brassyn', 'Freddie_PILOT_1981', 'HB_Wayfarer', 'HB_Odyssey']],
+  [
+    'Retrocomputing & preservation',
+    ['Project_Brassyn', 'Freddie_PILOT_1981', 'HB_Wayfarer', 'HB_Odyssey'],
+  ],
   ['Experimental platforms', ['Nimble_OS', 'TesseraGrid_TempleOS', 'TesseraGrid_Debian_GNU_Hurd']],
-  ['Personal Apple applications', ['Tessera_Grid_Apple', 'Tessera_Bloom', 'Pebble_Pal_iPhone', 'HB_PILOT']],
+  [
+    'Personal Apple applications',
+    ['Tessera_Grid_Apple', 'Tessera_Bloom', 'Pebble_Pal_iPhone', 'HB_PILOT'],
+  ],
   ['Experimental languages', ['GulfOfMexico']],
   ['Profile & website', ['James-HoneyBadger', 'James-HoneyBadger.github.io']],
 ];
