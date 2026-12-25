@@ -1,23 +1,63 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-24T06:34:27.819Z",
+  "generatedAt": "2026-12-25T06:34:06.804Z",
   "repos": [
     {
       "name": "Project_Brassyn",
       "url": "https://github.com/James-HoneyBadger/Project_Brassyn",
-      "description": "Project Brassyn (formerly Operation Honey Bee): independent experimental 32-bit Windows 2000 compatibility and modernization research.",
+      "description": "HB Brassyn — a free, noncommercial historical computing experiment for Windows 2000 (NT 5.0): compatibility research, original utilities and an offline programming toolkit. SP7 source-only; bring your own licensed Windows media.",
       "language": "C",
-      "stars": 2,
+      "stars": 5,
       "forks": 0,
-      "pushedAt": "2026-12-23T20:39:29Z",
+      "pushedAt": "2026-12-25T00:27:57Z",
       "createdAt": "2026-12-12T20:31:16Z",
       "archived": false,
       "topics": [
+        "compatibility",
+        "historical-computing",
+        "nt5",
         "retrocomputing",
+        "win32",
         "windows-2000"
       ],
       "license": "CC-BY-4.0",
-      "homepage": ""
+      "homepage": "https://github.com/James-HoneyBadger/Project_Brassyn/releases/tag/sp7-20261224-licensing-correction"
+    },
+    {
+      "name": "Freddie_PILOT_1981",
+      "url": "https://github.com/James-HoneyBadger/Freddie_PILOT_1981",
+      "description": "The recovered 1981 6502 FREDDIE PILOT editor and interpreter, repaired for a 4 KiB KIM-1 with original monitor ROM emulation.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-24T15:41:53Z",
+      "createdAt": "2026-12-18T00:00:15Z",
+      "archived": false,
+      "topics": [
+        "6502",
+        "pilot",
+        "preservation",
+        "retrocomputing"
+      ],
+      "license": "GPL-3.0",
+      "homepage": "https://honeybadgeruniverse.com/"
+    },
+    {
+      "name": "James-HoneyBadger.github.io",
+      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
+      "description": "Personal GitHub project directory of a retired applications developer",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-24T06:34:30Z",
+      "createdAt": "2025-12-12T14:54:30Z",
+      "archived": false,
+      "topics": [
+        "github-pages",
+        "portfolio"
+      ],
+      "license": "MIT",
+      "homepage": "https://james-honeybadger.github.io/"
     },
     {
       "name": "James-HoneyBadger",
@@ -51,23 +91,6 @@
       "homepage": ""
     },
     {
-      "name": "James-HoneyBadger.github.io",
-      "url": "https://github.com/James-HoneyBadger/James-HoneyBadger.github.io",
-      "description": "Personal GitHub project directory of a retired applications developer",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-23T12:17:41Z",
-      "createdAt": "2025-12-12T14:54:30Z",
-      "archived": false,
-      "topics": [
-        "github-pages",
-        "portfolio"
-      ],
-      "license": "MIT",
-      "homepage": "https://james-honeybadger.github.io/"
-    },
-    {
       "name": "Tessera_Grid_Apple",
       "url": "https://github.com/James-HoneyBadger/Tessera_Grid_Apple",
       "description": "TesseraGrid Lab — cellular automata experiments for Apple platforms.",
@@ -84,20 +107,6 @@
         "tesseragrid"
       ],
       "license": "MIT",
-      "homepage": ""
-    },
-    {
-      "name": "Project_Silver_Fox",
-      "url": "https://github.com/James-HoneyBadger/Project_Silver_Fox",
-      "description": "",
-      "language": "",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-19T18:07:45Z",
-      "createdAt": "2026-12-18T23:35:41Z",
-      "archived": false,
-      "topics": [],
-      "license": "",
       "homepage": ""
     },
     {
@@ -156,23 +165,6 @@
       "homepage": ""
     },
     {
-      "name": "LakeOntario",
-      "url": "https://github.com/James-HoneyBadger/LakeOntario",
-      "description": "A satirical BASIC-inspired programming language with a Canadian twist, interpreter and graphical IDE.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-10T15:32:35Z",
-      "createdAt": "2026-08-28T02:34:46Z",
-      "archived": false,
-      "topics": [
-        "basic",
-        "programming-language"
-      ],
-      "license": "MIT",
-      "homepage": ""
-    },
-    {
       "name": "GulfOfMexico",
       "url": "https://github.com/James-HoneyBadger/GulfOfMexico",
       "description": "An esoteric programming language and graphical IDE inspired by Lu Wilson's DreamBerd.",
@@ -198,24 +190,6 @@
       ],
       "license": "MIT",
       "homepage": "https://github.com/James-HoneyBadger/GulfOfMexico/blob/main/docs/LANGUAGE_REFERENCE.md"
-    },
-    {
-      "name": "HB_IowaSmallClaimsGuide",
-      "url": "https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide",
-      "description": "Independent open educational resources for understanding Iowa small claims court. Educational material only; not legal advice.",
-      "language": "",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-08T04:45:14Z",
-      "createdAt": "2026-11-26T02:57:16Z",
-      "archived": false,
-      "topics": [
-        "iowa",
-        "legal-literacy",
-        "open-educational-resources"
-      ],
-      "license": "NOASSERTION",
-      "homepage": ""
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-24T06:34:27.314Z",
+  "generatedAt": "2026-12-25T06:34:06.358Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
@@ -17,22 +17,11 @@
       "owner": "James-HoneyBadger",
       "name": "Project_Brassyn",
       "url": "https://github.com/James-HoneyBadger/Project_Brassyn",
-      "description": "Project Brassyn (formerly Operation Honey Bee): independent experimental 32-bit Windows 2000 compatibility and modernization research.",
+      "description": "HB Brassyn — a free, noncommercial historical computing experiment for Windows 2000 (NT 5.0): compatibility research, original utilities and an offline programming toolkit. SP7 source-only; bring your own licensed Windows media.",
       "language": "C",
-      "stars": 2,
+      "stars": 5,
       "forks": 0,
-      "pushedAt": "2026-12-23T20:39:29Z",
-      "archived": false
-    },
-    {
-      "owner": "James-HoneyBadger",
-      "name": "HB_IowaSmallClaimsGuide",
-      "url": "https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide",
-      "description": "Independent open educational resources for understanding Iowa small claims court. Educational material only; not legal advice.",
-      "language": "",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-08T04:45:14Z",
+      "pushedAt": "2026-12-25T00:27:57Z",
       "archived": false
     },
     {
