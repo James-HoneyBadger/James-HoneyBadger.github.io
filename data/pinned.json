@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-25T06:34:06.358Z",
+  "generatedAt": "2026-12-26T06:32:11.824Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
@@ -10,7 +10,7 @@
       "language": "C",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-25T16:12:37Z",
+      "pushedAt": "2026-12-26T02:02:14Z",
       "archived": false
     },
     {
@@ -19,9 +19,9 @@
       "url": "https://github.com/James-HoneyBadger/Project_Brassyn",
       "description": "HB Brassyn — a free, noncommercial historical computing experiment for Windows 2000 (NT 5.0): compatibility research, original utilities and an offline programming toolkit. SP7 source-only; bring your own licensed Windows media.",
       "language": "C",
-      "stars": 7,
+      "stars": 11,
       "forks": 0,
-      "pushedAt": "2026-12-25T00:27:57Z",
+      "pushedAt": "2026-12-26T04:08:38Z",
       "archived": false
     },
     {
@@ -32,7 +32,7 @@
       "language": "Python",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-19T18:04:12Z",
+      "pushedAt": "2026-12-26T02:49:22Z",
       "archived": false
     },
     {
@@ -40,10 +40,10 @@
       "name": "Pebble_Pal_iPhone",
       "url": "https://github.com/James-HoneyBadger/Pebble_Pal_iPhone",
       "description": "Pebble Pal — a native SwiftUI virtual pet rock for iPhone.",
-      "language": "JavaScript",
+      "language": "Swift",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-25T16:12:37Z",
+      "pushedAt": "2026-12-26T02:50:24Z",
       "archived": false
     },
     {
@@ -54,7 +54,18 @@
       "language": "Rust",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-20T14:38:34Z",
+      "pushedAt": "2026-12-26T02:48:18Z",
+      "archived": false
+    },
+    {
+      "owner": "James-HoneyBadger",
+      "name": "Gizmo_OS",
+      "url": "https://github.com/James-HoneyBadger/Gizmo_OS",
+      "description": "Native 65C02 operating environment for the RP6502 Picocomputer. Independent, local-first personal hobby project.",
+      "language": "C",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-26T02:02:56Z",
       "archived": false
     }
   ]
