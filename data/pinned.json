@@ -1,6 +1,6 @@
 {
   "user": "James-HoneyBadger",
-  "generatedAt": "2026-12-30T03:35:57.523Z",
+  "generatedAt": "2027-01-02T03:37:33.644Z",
   "pinned": [
     {
       "owner": "James-HoneyBadger",
@@ -17,11 +17,11 @@
       "owner": "James-HoneyBadger",
       "name": "Project_Brassyn",
       "url": "https://github.com/James-HoneyBadger/Project_Brassyn",
-      "description": "HB Brassyn — a free, noncommercial historical computing experiment for Windows 2000 (NT 5.0): compatibility research, original utilities and an offline programming toolkit. SP7 source-only; bring your own licensed Windows media.",
-      "language": "C",
-      "stars": 11,
+      "description": "Project:Brassyn — historical Windows computing research: SP7, Apple TV, ESP32 and Raspberry Pi. Source, qualification and preserved downloads.",
+      "language": "Python",
+      "stars": 12,
       "forks": 0,
-      "pushedAt": "2026-12-27T04:08:30Z",
+      "pushedAt": "2027-01-02T03:00:41Z",
       "archived": false
     },
     {
@@ -32,7 +32,7 @@
       "language": "C",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-26T02:02:56Z",
+      "pushedAt": "2026-12-30T03:35:55Z",
       "archived": false
     }
   ]

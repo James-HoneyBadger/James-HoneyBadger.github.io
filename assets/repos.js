@@ -150,7 +150,16 @@ function renderCard(repo) {
 const CATEGORIES = [
   [
     'Retrocomputing & preservation',
-    ['Project_Brassyn', 'Freddie_PILOT_1981', 'HB_Wayfarer', 'HB_Odyssey'],
+    [
+      'Project_Brassyn',
+      'Brassyn_III',
+      'Brassyn_Jr',
+      'Brassyn_AppleTV',
+      'Project-Aurum',
+      'Freddie_PILOT_1981',
+      'HB_Wayfarer',
+      'HB_Odyssey',
+    ],
   ],
   ['Experimental platforms', ['Nimble_OS', 'TesseraGrid_TempleOS', 'TesseraGrid_Debian_GNU_Hurd']],
   [
