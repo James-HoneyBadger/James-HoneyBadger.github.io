@@ -6,7 +6,7 @@
     <title>Pinned Projects | James HoneyBadger</title>
     <meta
       name="description"
-      content="Pinned repositories from @James-HoneyBadger in GitHub profile order, featuring Nimble/OS 1.0.1 and TesseraGrid Nano on Arduino UNO R3, with both hardware-qualified display profiles."
+      content="Personal projects by @James-HoneyBadger, including Project:Brassyn, Project Aurum, hardware-qualified Nimble/OS and TesseraGrid Nano, and pinned GitHub repositories."
     />
     <link rel="canonical" href="https://james-honeybadger.github.io/" />
     <meta property="og:type" content="website" />
@@ -14,7 +14,7 @@
     <meta property="og:title" content="Pinned Projects | James HoneyBadger" />
     <meta
       property="og:description"
-      content="Pinned repositories from @James-HoneyBadger in GitHub profile order, featuring Nimble/OS 1.0.1 and TesseraGrid Nano on Arduino UNO R3, with both hardware-qualified display profiles."
+      content="Personal projects by @James-HoneyBadger, including Project:Brassyn, Project Aurum, hardware-qualified Nimble/OS and TesseraGrid Nano, and pinned GitHub repositories."
     />
     <meta property="og:url" content="https://james-honeybadger.github.io/" />
     <meta property="og:image" content="https://james-honeybadger.github.io/hb.jpg" />
@@ -110,16 +110,117 @@
           <div class="grid">
             <article class="card">
               <h3>
-                <a href="https://github.com/James-HoneyBadger/Project_Brassyn">Project Brassyn</a>
+                <a href="https://github.com/James-HoneyBadger/Project_Brassyn">Project:Brassyn</a>
               </h3>
               <p class="desc">
-                A source-only Windows 2000 compatibility and modernization experiment. Bring your
-                own licensed Windows media.
+                My free, noncommercial family of historical Windows computing experiments,
+                consolidated January 1, 2027. It brings together the original source-only x86
+                Windows 2000 SP7 toolkit, native Apple TV research, ESP32 emulation and bare-metal
+                Raspberry Pi research. Current development is in this repository; original release
+                downloads and checksums remain at their established locations.
+              </p>
+              <p class="desc">
+                Raspberry Pi 5 Windows 2000 research (Brassyn IV) has a built P0 diagnostic kernel
+                but awaits physical qualification. Windows 7 feasibility research is planned only.
+                Bring your own lawfully licensed guest operating systems and other required inputs;
+                no proprietary guest images are distributed.
               </p>
               <p>
                 <a
                   href="https://github.com/James-HoneyBadger/Project_Brassyn/releases/download/sp7-20261224-licensing-correction/Project-Brassyn-SP7-Showcase.mp4"
                   >SP7 showcase (MP4, 73 MiB)</a
+                >
+              </p>
+            </article>
+            <article class="card">
+              <h3>
+                <a
+                  href="https://github.com/James-HoneyBadger/Project_Brassyn/tree/main/implementations/Brassyn_III"
+                  >Brassyn III — Raspberry Pi Zero 2 W</a
+                >
+              </h3>
+              <p class="desc">
+                An x86 Windows 2000 guest running locally in bare-metal ARM64 firmware, with Circle,
+                Tiny386 and SeaBIOS; no Linux host. On January 1, physical tests demonstrated the
+                interactive Explorer desktop, mouse input, FreeCell after four successful moves, and
+                a command prompt listing the guest C: drive. A separate P10 diagnostic passed
+                keyboard and mouse input through one USB hub.
+              </p>
+              <p class="desc">
+                Boot and rendering are very slow. A dedicated combined Windows keyboard/mouse test,
+                external USB storage, repeatable reboot and persistent guest writes remain
+                unqualified. Bring your own licensed Windows media.
+              </p>
+              <p>
+                <a
+                  href="https://github.com/James-HoneyBadger/Project_Brassyn/blob/main/implementations/Brassyn_III/docs/QUALIFICATION.md"
+                  >Physical qualification and photographs</a
+                >
+                ·
+                <a
+                  href="https://github.com/James-HoneyBadger/Brassyn_III/releases/tag/v0.1.0-preview"
+                  >Original firmware and source preview</a
+                >
+              </p>
+            </article>
+            <article class="card">
+              <h3>
+                <a href="https://github.com/James-HoneyBadger/Project-Aurum">Project Aurum</a>
+              </h3>
+              <p class="desc">
+                Brassyn's sister project explores classic Macintosh computing on very small
+                hardware. On January 1, a physical Raspberry Pi Zero 2 W reached an interactive Mac
+                OS 9.0.4 Finder with 128 MB guest RAM; Internet Explorer 4.5 and Graphing Calculator
+                1.1 launched. Interaction was noticeably laggy but workable.
+              </p>
+              <p class="desc">
+                Uses SheepShaver on 32-bit Raspberry Pi OS Lite with SDL2, not bare metal. The
+                source installer requires your own lawfully obtained Macintosh ROM and bootable Mac
+                OS disk image; no proprietary software is included. Independent clean-install
+                retesting and persistence qualification are pending.
+              </p>
+              <p>
+                <a
+                  href="https://github.com/James-HoneyBadger/Project-Aurum/blob/main/docs/QUALIFICATION.md"
+                  >Physical milestone and pending tests</a
+                >
+              </p>
+            </article>
+            <article class="card">
+              <h3>
+                <a
+                  href="https://github.com/James-HoneyBadger/Project_Brassyn/tree/main/implementations/Brassyn_Jr"
+                  >Brassyn Jr. — ESP32</a
+                >
+              </h3>
+              <p class="desc">
+                An offline adaptation of FabGL2's PC emulator for the LilyGO TTGO VGA32. MS-DOS
+                6.22, Windows 3.1 and Solitaire were demonstrated on physical hardware. Bring your
+                own licensed DOS and Windows media.
+              </p>
+              <p>
+                <a
+                  href="https://github.com/James-HoneyBadger/Brassyn_Jr/releases/tag/v0.1.0-preview"
+                  >Original physical firmware and source preview</a
+                >
+              </p>
+            </article>
+            <article class="card">
+              <h3>
+                <a
+                  href="https://github.com/James-HoneyBadger/Project_Brassyn/tree/main/implementations/Brassyn_AppleTV"
+                  >Brassyn Apple TV</a
+                >
+              </h3>
+              <p class="desc">
+                Windows 2000 running natively on a first-generation Apple TV, with keyboard and
+                mouse through a USB hub. Physical two-OS integration and SP7 qualification remain
+                pending. Supply your own licensed Windows media and compatible loader inputs.
+              </p>
+              <p>
+                <a
+                  href="https://github.com/James-HoneyBadger/Brassyn_AppleTV/releases/tag/v0.1.0-preview"
+                  >Original source preview</a
                 >
               </p>
             </article>
